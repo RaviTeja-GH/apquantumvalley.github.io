@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Networking | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
-    <!-- Google tag (gtag.js) -->
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -13,6 +14,61 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
+
+<style>
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
+}
+
+.code-block {
+    background: #020617;
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 12px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9rem;
+    color: #7dd3fc;
+    line-height: 1.5;
+}
+
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+</style>
 </head>
 
 <body>
@@ -23,6 +79,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -31,7 +88,7 @@
         <a href="cloud.html">Cloud Computing</a>
         <a href="devops.html">DevOps</a>
         <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="data.html">Data & Analytics</a>
+        <a href="data.html">Data &amp; Analytics</a>
         <a href="ai.html">Artificial Intelligence</a>
 
         <a href="web-architecture.html">Web Architecture</a>
@@ -43,99 +100,224 @@
 </nav>
 
 <header class="hero">
-<h1>Networking</h1>
-<p class="tagline">How computers communicate across the world</p>
+    <h1>Networking</h1>
+    <p class="tagline">How computers, servers, and cloud systems communicate across the world</p>
 </header>
 
 <!-- WHAT IS NETWORK -->
 <section>
-<h2>What is a Network?</h2>
+<h2>What is a Computer Network?</h2>
 <div class="info-box">
-A computer network is a group of devices connected together to share data and resources.
-Examples include home WiFi, office networks and the internet.
+A <b>computer network</b> is a collection of interconnected devices—such as laptops, smartphones, routers, and cloud servers—that exchange data and share resources using standardized communication rules called <b>protocols</b>.
 </div>
 </section>
 
+<!-- TYPES OF NETWORKS -->
 <section>
 <h2>Types of Networks</h2>
 <div class="info-box">
 <ul>
-<li><b>LAN (Local Area Network):</b> Small area like home, school or office</li>
-<li><b>WAN (Wide Area Network):</b> Large area across cities or countries</li>
-<li><b>Internet:</b> The global network connecting all networks</li>
-<li><b>Intranet:</b> Private internal company network</li>
+  <li><b>LAN (Local Area Network):</b> Connects devices within a limited area such as a home, school, or office.</li>
+  <li><b>MAN (Metropolitan Area Network):</b> Spans a city or large university campus.</li>
+  <li><b>WAN (Wide Area Network):</b> Connects multiple LANs across cities, countries, or continents.</li>
+  <li><b>Internet:</b> The global "network of networks" connecting billions of public and private systems worldwide.</li>
+  <li><b>Intranet:</b> A private internal network accessible only to authorized employees inside an organization.</li>
+</ul>
+</div>
+</section>
+
+<!-- OSI MODEL -->
+<section>
+<h2>The OSI Model (7 Layers of Networking)</h2>
+<div class="info-box table-wrap">
+<p>The OSI model explains how data travels from an application on one computer to another across a network:</p>
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Layer</th>
+      <th>Name</th>
+      <th>Role &amp; Examples</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>7</b></td>
+      <td>Application</td>
+      <td>User-facing protocols (HTTP/HTTPS, DNS, SMTP, SSH)</td>
+    </tr>
+    <tr>
+      <td><b>6</b></td>
+      <td>Presentation</td>
+      <td>Data formatting, compression, and TLS/SSL encryption</td>
+    </tr>
+    <tr>
+      <td><b>5</b></td>
+      <td>Session</td>
+      <td>Manages and maintains communication sessions between apps</td>
+    </tr>
+    <tr>
+      <td><b>4</b></td>
+      <td>Transport</td>
+      <td>End-to-end delivery and port numbers (TCP, UDP)</td>
+    </tr>
+    <tr>
+      <td><b>3</b></td>
+      <td>Network</td>
+      <td>Logical addressing and routing across networks (IP, Routers)</td>
+    </tr>
+    <tr>
+      <td><b>2</b></td>
+      <td>Data Link</td>
+      <td>Local hardware addressing via MAC addresses (Ethernet, Wi-Fi, Switches)</td>
+    </tr>
+    <tr>
+      <td><b>1</b></td>
+      <td>Physical</td>
+      <td>Raw electrical signals, fiber-optic light pulses, and radio waves</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</section>
+
+<!-- IP ADDRESSING -->
+<section>
+<h2>IP Addresses &amp; Subnetting</h2>
+<div class="info-box">
+Every device on a network needs an <b>IP (Internet Protocol) address</b>—similar to a postal address—so data packets know where to go.
+<ul>
+  <li><b>IPv4 vs. IPv6:</b> IPv4 uses 32-bit addresses like <code>192.168.1.1</code> (~4.3 billion addresses), while IPv6 uses 128-bit addresses like <code>2001:0db8::1</code> to support virtually unlimited devices.</li>
+  <li><b>Public IP:</b> Globally unique address assigned by your ISP, visible on the internet.</li>
+  <li><b>Private IP:</b> Used only inside local home/office networks (e.g., <code>192.168.x.x</code>, <code>10.x.x.x</code>).</li>
+  <li><b>Static vs. Dynamic IP:</b> Static IPs stay fixed (ideal for servers); Dynamic IPs are assigned automatically by <b>DHCP</b>.</li>
+  <li><b>Subnetting (CIDR):</b> Divides a large network into smaller, isolated sub-networks (e.g., <code>10.0.1.0/24</code>) for better security and performance.</li>
+</ul>
+</div>
+</section>
+
+<!-- PROTOCOLS -->
+<section>
+<h2>Important Networking Protocols</h2>
+<div class="info-box">
+<ul>
+  <li><b>DNS (Domain Name System):</b> The phonebook of the internet—translates human-readable domain names (like <code>apquantumvalley.in</code>) into IP addresses.</li>
+  <li><b>HTTP / HTTPS:</b> Transfers web pages between browsers and servers; HTTPS adds TLS encryption for security.</li>
+  <li><b>TCP (Transmission Control Protocol):</b> Reliable, connection-oriented delivery that guarantees packets arrive in order (used for web, email, file transfers).</li>
+  <li><b>UDP (User Datagram Protocol):</b> Faster, connectionless delivery without error-checking overhead (used for live video streaming, gaming, VoIP, DNS).</li>
+  <li><b>DHCP:</b> Automatically assigns IP addresses, subnet masks, and gateways to devices joining a network.</li>
+</ul>
+</div>
+</section>
+
+<!-- PORTS -->
+<section>
+<h2>Common Network Ports</h2>
+<div class="info-box table-wrap">
+<p>While an IP address identifies a machine, a <b>port number</b> identifies the specific service running on that machine:</p>
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Port</th>
+      <th>Protocol / Service</th>
+      <th>Common Use</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>22</b></td>
+      <td>SSH</td>
+      <td>Secure remote terminal login to Linux servers</td>
+    </tr>
+    <tr>
+      <td><b>53</b></td>
+      <td>DNS</td>
+      <td>Domain name resolution</td>
+    </tr>
+    <tr>
+      <td><b>80</b></td>
+      <td>HTTP</td>
+      <td>Unencrypted web traffic</td>
+    </tr>
+    <tr>
+      <td><b>443</b></td>
+      <td>HTTPS</td>
+      <td>Encrypted web traffic (TLS/SSL)</td>
+    </tr>
+    <tr>
+      <td><b>3306 / 5432</b></td>
+      <td>MySQL / PostgreSQL</td>
+      <td>Relational database connections</td>
+    </tr>
+    <tr>
+      <td><b>3389</b></td>
+      <td>RDP</td>
+      <td>Windows Remote Desktop Protocol</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</section>
+
+<!-- NETWORK DEVICES -->
+<section>
+<h2>Core Network Devices</h2>
+<div class="info-box">
+<ul>
+  <li><b>Router:</b> Connects different networks together (such as your home LAN to the internet) and routes packets to their destination.</li>
+  <li><b>Switch:</b> Connects multiple devices within the same local network using MAC addresses.</li>
+  <li><b>Firewall:</b> Inspects incoming and outgoing traffic and blocks unauthorized connections based on security rules.</li>
+  <li><b>Load Balancer:</b> Distributes incoming user traffic evenly across multiple backend servers to prevent overload and ensure high availability.</li>
+</ul>
+</div>
+</section>
+
+<!-- TROUBLESHOOTING COMMANDS -->
+<section>
+<h2>Essential Network Troubleshooting Commands</h2>
+<div class="info-box">
+<p>Engineers use these built-in terminal commands daily to diagnose connectivity issues:</p>
+<pre class="code-block"># Test if a host is reachable and measure latency
+ping google.com
+
+# Check the DNS IP address for a domain
+nslookup apquantumvalley.in
+
+# Trace the network hops between you and a server
+traceroute google.com   # (use 'tracert' on Windows)
+
+# Test an HTTP endpoint and view response headers
+curl -I https://apquantumvalley.in</pre>
+</div>
+</section>
+
+<!-- SECURITY -->
+<section>
+<h2>Network Security Basics</h2>
+<div class="info-box">
+<ul>
+  <li><b>VPN (Virtual Private Network):</b> Creates an encrypted tunnel over public networks for secure remote access.</li>
+  <li><b>NAT (Network Address Translation):</b> Allows multiple private devices on a LAN to share a single public IP address while hiding internal IPs.</li>
+  <li><b>Packet Filtering &amp; VLANs:</b> Segments sensitive devices (like servers or IoT) from general user traffic and blocks suspicious packets.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>IP Address</h2>
-<div class="info-box">
-Every device connected to a network has an IP address (like a house address).
-It allows devices to find and communicate with each other.
-<ul>
-<li>Public IP – visible on the internet</li>
-<li>Private IP – used inside home/office network</li>
-<li>Static IP – fixed address</li>
-<li>Dynamic IP – changes automatically</li>
-</ul>
-</div>
-</section>
-
-<section>
-<h2>Important Protocols</h2>
-<div class="info-box">
-<ul>
-<li><b>HTTP:</b> Loads websites</li>
-<li><b>HTTPS:</b> Secure encrypted website communication</li>
-<li><b>DNS:</b> Converts domain names into IP addresses</li>
-<li><b>TCP:</b> Reliable data transfer</li>
-<li><b>UDP:</b> Faster but less reliable transfer</li>
-</ul>
-</div>
-</section>
-
-<section>
-<h2>Ports</h2>
-<div class="info-box">
-Ports act like doors on a computer allowing services to communicate.
-<ul>
-<li>80 – HTTP</li>
-<li>443 – HTTPS</li>
-<li>22 – SSH (remote login)</li>
-<li>21 – FTP (file transfer)</li>
-</ul>
-</div>
-</section>
-
-<section>
-<h2>Network Devices</h2>
-<div class="info-box">
-<ul>
-<li><b>Router:</b> Connects networks to the internet</li>
-<li><b>Switch:</b> Connects devices inside a network</li>
-<li><b>Firewall:</b> Filters traffic for security</li>
-<li><b>Load Balancer:</b> Distributes traffic across servers</li>
-</ul>
-</div>
-</section>
-
-<section>
-<h2>Basic Security</h2>
-<div class="info-box">
-<ul>
-<li>VPN – secure remote connection</li>
-<li>NAT – hides internal IP addresses</li>
-<li>Packet filtering – blocks malicious traffic</li>
-</ul>
-</div>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
 </section>
 
 <footer>
   <h3>Quantum Valley</h3>
-  <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px; color:#94a3b8;">
     © 2026 Quantum Valley. All Rights Reserved.
   </p>
