@@ -1,12 +1,11 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quantum Access Portal</title>
-
+<title>Quantum Access Portal | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
@@ -15,310 +14,349 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
+
 <style>
+* {
+    box-sizing: border-box;
+}
 
 /* ===== Background ===== */
-body{
-    margin:0;
-    font-family:Arial, Helvetica, sans-serif;
-    height:100vh;
-    background: radial-gradient(circle at center,#0f172a,#020617);
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    color:white;
-    overflow:hidden;
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #0f172a, #020617);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    overflow: hidden;
+    padding: 20px;
 }
 
 /* ===== Portal Screen ===== */
-.portal{
-    text-align:center;
+.portal {
+    text-align: center;
 }
 
-.portal h1{
-    font-size:40px;
-    margin-bottom:10px;
+.portal h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
 }
 
-.portal p{
-    color:#94a3b8;
-    margin-bottom:40px;
+.portal p {
+    color: #94a3b8;
+    margin-bottom: 40px;
 }
 
 /* Glowing Core */
-.quantum-core{
-    width:140px;
-    height:140px;
-    border-radius:50%;
-    background: radial-gradient(circle,#38bdf8,#0284c7,#020617);
-    margin:auto;
-    box-shadow:0 0 40px #38bdf8, 0 0 80px #0ea5e9;
-    cursor:pointer;
-    animation:pulse 2s infinite;
+.quantum-core {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #38bdf8, #0284c7, #020617);
+    margin: auto;
+    box-shadow: 0 0 40px #38bdf8, 0 0 80px #0ea5e9;
+    cursor: pointer;
+    animation: pulse 2s infinite;
 }
 
-@keyframes pulse{
-    0%{ transform:scale(1); }
-    50%{ transform:scale(1.08); }
-    100%{ transform:scale(1); }
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.08); }
+    100% { transform: scale(1); }
 }
 
 /* ===== Login Card ===== */
-.login-container{
-    display:none;
-    background:#020617;
-    padding:35px;
-    border-radius:18px;
-    box-shadow:0 0 40px rgba(56,189,248,0.5);
-    width:320px;
-    text-align:center;
+.login-container {
+    display: none;
+    background: #020617;
+    padding: 32px;
+    border-radius: 18px;
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    box-shadow: 0 0 40px rgba(56, 189, 248, 0.35);
+    width: 100%;
+    max-width: 360px;
+    text-align: center;
 }
 
-.login-container h2{
-    margin-bottom:20px;
+.login-container h2 {
+    margin: 0 0 18px;
+    color: #f8fafc;
 }
 
-.login-container input{
-    width:100%;
-    padding:12px;
-    margin:12px 0;
-    border-radius:10px;
-    border:1px solid #334155;
-    background:#0f172a;
-    color:white;
-    font-size:15px;
+.login-container input {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.login-container input:focus {
+    border-color: #38bdf8;
 }
 
 /* ===== PASSWORD TOGGLE ===== */
-
-.password-wrapper{
-    position:relative;
-    width:100%;
+.password-wrapper {
+    position: relative;
+    width: 100%;
 }
 
-.password-wrapper input{
-    padding-right:120px;
+.password-wrapper input {
+    padding-right: 105px;
 }
 
-/* toggle button */
-.quantum-toggle{
-    position:absolute;
-    right:8px;
-    top:50%;
-    transform:translateY(-50%);
-    display:flex;
-    align-items:center;
-    gap:8px;
-    cursor:pointer;
-    background:rgba(37,99,235,0.15);
-    padding:5px 10px;
-    border-radius:20px;
-    border:1px solid rgba(56,189,248,0.4);
+.quantum-toggle {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    background: rgba(37, 99, 235, 0.15);
+    padding: 5px 10px;
+    border-radius: 20px;
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    font-size: 11px;
+    font-weight: 700;
+    user-select: none;
 }
 
-/* glowing dot */
-.quantum-dot{
-    width:12px;
-    height:12px;
-    border-radius:50%;
-    background:#38bdf8;
-    box-shadow:0 0 10px #38bdf8, 0 0 20px #38bdf8;
+.quantum-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #38bdf8;
+    box-shadow: 0 0 10px #38bdf8, 0 0 20px #38bdf8;
 }
 
-/* text */
-#toggleText{
-    font-size:12px;
-    color:#38bdf8;
-    font-weight:600;
-    margin-top:10px;
+#toggleText {
+    font-size: 12px;
+    color: #38bdf8;
+    font-weight: 600;
+    margin: 6px 0 14px;
+    letter-spacing: 0.06em;
 }
 
-/* active */
-.quantum-toggle.active{
-    background:rgba(34,197,94,0.2);
-    border:1px solid #22c55e;
+.quantum-toggle.active {
+    background: rgba(34, 197, 94, 0.2);
+    border: 1px solid #22c55e;
 }
 
-.quantum-toggle.active .quantum-dot{
-    background:#22c55e;
-    box-shadow:0 0 12px #22c55e, 0 0 25px #22c55e;
+.quantum-toggle.active .quantum-dot {
+    background: #22c55e;
+    box-shadow: 0 0 12px #22c55e, 0 0 25px #22c55e;
+}
+
+/* Inline Error */
+.error-msg {
+    display: none;
+    color: #f87171;
+    background: rgba(239, 68, 68, 0.12);
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 13px;
+    margin-bottom: 14px;
 }
 
 /* Button */
-button{
-    width:100%;
-    padding:12px;
-    border:none;
-    border-radius:12px;
-    background:linear-gradient(90deg,#38bdf8,#2563eb);
-    color:white;
-    font-size:16px;
-    cursor:pointer;
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #38bdf8, #2563eb);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
 }
 
-button:hover{
-    opacity:0.9;
-}
-    /* ===== QUANTUM PORTAL ANIMATION ===== */
-
-.portal-effect{
-    position:fixed;
-    inset:0;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    pointer-events:none;
-    opacity:0;
+button:hover {
+    opacity: 0.9;
 }
 
-.portal-effect.active{
-    opacity:1;
+.back-home {
+    display: inline-block;
+    margin-top: 18px;
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
 }
 
-/* expanding rings */
-
-.ring{
-    position:absolute;
-    border-radius:50%;
-    border:2px solid #38bdf8;
-    box-shadow:0 0 20px #38bdf8, 0 0 60px #0ea5e9;
-    animation:portalExpand 1.2s ease-out forwards;
+.back-home:hover {
+    color: #38bdf8;
 }
 
-.ring1{ width:120px; height:120px; }
-.ring2{ width:120px; height:120px; animation-delay:.2s; }
-.ring3{ width:120px; height:120px; animation-delay:.4s; }
-
-@keyframes portalExpand{
-    0%{
-        transform:scale(0.3);
-        opacity:1;
-    }
-    70%{
-        opacity:.9;
-    }
-    100%{
-        transform:scale(8);
-        opacity:0;
-    }
+.portal-note {
+    margin-top: 16px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(148, 163, 184, 0.2);
+    font-size: 11.5px;
+    color: #64748b;
+    line-height: 1.4;
 }
 
-/* white flash (portal burst) */
-.flash{
-    position:absolute;
-    width:200px;
-    height:200px;
-    border-radius:50%;
-    background:radial-gradient(circle,rgba(255,255,255,.9),rgba(56,189,248,.4),transparent);
-    animation:portalFlash .8s ease-out forwards;
+/* ===== QUANTUM PORTAL ANIMATION ===== */
+.portal-effect {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+    opacity: 0;
 }
 
-@keyframes portalFlash{
-    0%{ transform:scale(.5); opacity:1; }
-    100%{ transform:scale(6); opacity:0; }
+.portal-effect.active {
+    opacity: 1;
 }
 
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 2px solid #38bdf8;
+    box-shadow: 0 0 20px #38bdf8, 0 0 60px #0ea5e9;
+    animation: portalExpand 1.2s ease-out forwards;
+}
+
+.ring1 { width: 120px; height: 120px; }
+.ring2 { width: 120px; height: 120px; animation-delay: 0.2s; }
+.ring3 { width: 120px; height: 120px; animation-delay: 0.4s; }
+
+@keyframes portalExpand {
+    0% { transform: scale(0.3); opacity: 1; }
+    70% { opacity: 0.9; }
+    100% { transform: scale(8); opacity: 0; }
+}
+
+.flash {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.9), rgba(56, 189, 248, 0.4), transparent);
+    animation: portalFlash 0.8s ease-out forwards;
+}
+
+@keyframes portalFlash {
+    0% { transform: scale(0.5); opacity: 1; }
+    100% { transform: scale(6); opacity: 0; }
+}
 </style>
-
 </head>
 
 <body>
 
-<!-- STEP 1 -->
-
+<!-- STEP 1: PORTAL SCREEN -->
 <div class="portal" id="portalScreen">
     <h1>Quantum Access Portal</h1>
-    <p>Click the Quantum Core</p>
-    <div class="quantum-core" onclick="activateCore()"></div>
+    <p>Click the Quantum Core to initialize login</p>
+    <div class="quantum-core" onclick="activateCore()" title="Activate Quantum Core"></div>
+
+    <div style="margin-top: 32px;">
+        <a href="index.html" class="back-home">← Back to Home</a>
+    </div>
+
     <!-- PORTAL OPENING EFFECT -->
-<div id="portalEffect" class="portal-effect">
-    <div class="ring ring1"></div>
-    <div class="ring ring2"></div>
-    <div class="ring ring3"></div>
-    <div class="ring ring4"></div>
-    <div class="ring ring5"></div>
-    <div class="ring ring6"></div>
-    <div class="ring ring7"></div>
-    <div class="ring ring8"></div>
-    <div class="ring ring9"></div>
-    <div class="ring ring10"></div>
-
-
-
-    <div class="flash"></div>
-</div>
-</div>
-
-<!-- STEP 2 LOGIN -->
-
-<div class="login-container" id="loginBox">
-    <h2>Quantum Login</h2>
-
-<input type="text" id="username" placeholder="Username">
-
-<div class="password-wrapper">
-    <input type="password" id="password" placeholder="Password">
-
-    <div class="quantum-toggle" onclick="togglePassword()">
-        <div class="quantum-dot"></div>
-        <span>CORE</span>
+    <div id="portalEffect" class="portal-effect">
+        <div class="ring ring1"></div>
+        <div class="ring ring2"></div>
+        <div class="ring ring3"></div>
+        <div class="flash"></div>
     </div>
 </div>
 
-<div id="toggleText">LOCKED</div>
+<!-- STEP 2: LOGIN CARD -->
+<div class="login-container" id="loginBox">
+    <h2>Quantum Login</h2>
 
-<button onclick="login()">Enter System</button>
+    <form onsubmit="login(event)">
+        <input type="text" id="username" placeholder="Username" autocomplete="username" required>
 
+        <div class="password-wrapper">
+            <input type="password" id="password" placeholder="Password" autocomplete="current-password" required>
+            <div class="quantum-toggle" onclick="togglePassword()">
+                <div class="quantum-dot"></div>
+                <span>CORE</span>
+            </div>
+        </div>
+
+        <div id="toggleText">LOCKED</div>
+        <div id="errorMsg" class="error-msg">Invalid username or password.</div>
+
+        <button type="submit">Enter System</button>
+    </form>
+
+    <a href="index.html" class="back-home">← Back to Home</a>
+
+    <div class="portal-note">
+        Demo access portal for apquantumvalley.in — an independent personal learning project.
+    </div>
 </div>
 
 <script>
-
-function activateCore(){
-
-    const effect = document.getElementById("portalEffect");
-
-    // start animation
-    effect.classList.add("active");
-
-    // after animation → open login
-    setTimeout(()=>{
-        document.getElementById("portalScreen").style.display="none";
-        document.getElementById("loginBox").style.display="block";
-        effect.classList.remove("active");
-    },900);
+// Redirect if already logged in
+if (localStorage.getItem("quantum_user")) {
+    window.location.href = "dashboard.html";
 }
 
-/* SHOW PASSWORD CORE */
-function togglePassword(){
+function activateCore() {
+    const effect = document.getElementById("portalEffect");
+    effect.classList.add("active");
+
+    setTimeout(() => {
+        document.getElementById("portalScreen").style.display = "none";
+        document.getElementById("loginBox").style.display = "block";
+        effect.classList.remove("active");
+        document.getElementById("username").focus();
+    }, 900);
+}
+
+/* SHOW / HIDE PASSWORD */
+function togglePassword() {
     const pass = document.getElementById("password");
     const toggle = document.querySelector(".quantum-toggle");
     const text = document.getElementById("toggleText");
 
-    if(pass.type==="password"){
-        pass.type="text";
+    if (pass.type === "password") {
+        pass.type = "text";
         toggle.classList.add("active");
-        text.innerText="CORE ACTIVE";
-    }else{
-        pass.type="password";
+        text.innerText = "CORE ACTIVE";
+        text.style.color = "#22c55e";
+    } else {
+        pass.type = "password";
         toggle.classList.remove("active");
-        text.innerText="LOCKED";
+        text.innerText = "LOCKED";
+        text.style.color = "#38bdf8";
     }
 }
 
 /* LOGIN */
-function login(){
-    const user=document.getElementById("username").value;
-    const pass=document.getElementById("password").value;
+function login(event) {
+    event.preventDefault();
 
-    if(user==="quantum" && pass==="Access_Portal"){
-        localStorage.setItem("quantum_user",user);
-        localStorage.setItem("login_time",new Date().toLocaleString());
-        window.location.href="dashboard.html";
-    }else{
-        alert("Invalid Credentials");
+    const user = document.getElementById("username").value.trim();
+    const pass = document.getElementById("password").value;
+    const errorMsg = document.getElementById("errorMsg");
+
+    if (user === "quantum" && pass === "Access_Portal") {
+        localStorage.setItem("quantum_user", user);
+        localStorage.setItem("login_time", new Date().toLocaleString());
+        window.location.href = "dashboard.html";
+    } else {
+        errorMsg.style.display = "block";
     }
 }
-
 </script>
 
 </body>
