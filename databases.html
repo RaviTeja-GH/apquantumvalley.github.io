@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Databases | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
-    <!-- Google tag (gtag.js) -->
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -13,6 +14,61 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
+
+<style>
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
+}
+
+.code-block {
+    background: #020617;
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 12px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9rem;
+    color: #7dd3fc;
+    line-height: 1.5;
+}
+
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+</style>
 </head>
 
 <body>
@@ -22,6 +78,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -30,7 +87,7 @@
         <a href="cloud.html">Cloud Computing</a>
         <a href="devops.html">DevOps</a>
         <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="data.html">Data & Analytics</a>
+        <a href="data.html">Data &amp; Analytics</a>
         <a href="ai.html">Artificial Intelligence</a>
 
         <a href="web-architecture.html">Web Architecture</a>
@@ -42,25 +99,57 @@
 </nav>
 
 <header class="hero">
-<h1>Databases</h1>
-<p class="tagline">Where applications store and retrieve information</p>
+    <h1>Databases</h1>
+    <p class="tagline">Where applications store, organize, and retrieve information</p>
 </header>
 
 <section>
 <h2>What is a Database?</h2>
 <div class="info-box">
-A database is an organized collection of data stored electronically so it can be easily accessed, managed and updated.
-All modern applications — banking, shopping, social media — depend on databases.
+A database is an organized collection of data stored electronically so it can be reliably accessed, queried, managed, and updated.
+Almost every modern application—banking, e-commerce, social media, and cloud platforms—relies on a Database Management System (DBMS) behind the scenes.
 </div>
 </section>
 
 <section>
-<h2>Types of Databases</h2>
-<div class="info-box">
-<ul>
-<li><b>Relational Databases (SQL):</b> Store data in tables with rows and columns</li>
-<li><b>NoSQL Databases:</b> Store data as documents, key-value pairs or graphs</li>
-</ul>
+<h2>SQL vs. NoSQL Databases</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Relational (SQL)</th>
+      <th>Non-Relational (NoSQL)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Data Structure</b></td>
+      <td>Tables with fixed rows and columns</td>
+      <td>Documents, key-value pairs, graphs, or wide columns</td>
+    </tr>
+    <tr>
+      <td><b>Schema</b></td>
+      <td>Strict, predefined schema</td>
+      <td>Flexible / dynamic schema</td>
+    </tr>
+    <tr>
+      <td><b>Scaling</b></td>
+      <td>Primarily vertical (bigger server)</td>
+      <td>Primarily horizontal (more servers)</td>
+    </tr>
+    <tr>
+      <td><b>Best For</b></td>
+      <td>Complex queries, financial transactions, structured data</td>
+      <td>Rapidly changing data, real-time caching, massive scale</td>
+    </tr>
+    <tr>
+      <td><b>Examples</b></td>
+      <td>PostgreSQL, MySQL, Oracle, SQL Server</td>
+      <td>MongoDB, Redis, Cassandra, DynamoDB, Neo4j</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
@@ -68,45 +157,66 @@ All modern applications — banking, shopping, social media — depend on databa
 <h2>Relational Database Concepts</h2>
 <div class="info-box">
 <ul>
-<li>Table – collection of records</li>
-<li>Row – single record</li>
-<li>Column – attribute of data</li>
-<li>Primary Key – unique identifier</li>
-<li>Foreign Key – link between tables</li>
+  <li><b>Table:</b> A structured collection of related records (e.g., <code>users</code> or <code>orders</code>).</li>
+  <li><b>Row (Record):</b> A single entry inside a table.</li>
+  <li><b>Column (Attribute):</b> A specific field or property of each record (e.g., <code>email</code>, <code>created_at</code>).</li>
+  <li><b>Primary Key:</b> A unique identifier for every row in a table (cannot be NULL or duplicated).</li>
+  <li><b>Foreign Key:</b> A column that links to the Primary Key of another table to enforce relationships.</li>
+  <li><b>Normalization:</b> Organizing tables to reduce duplicate data and keep updates consistent.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>Basic SQL Operations</h2>
+<h2>Essential SQL Operations &amp; Clauses</h2>
 <div class="info-box">
 <ul>
-<li>SELECT – retrieve data</li>
-<li>INSERT – add data</li>
-<li>UPDATE – modify data</li>
-<li>DELETE – remove data</li>
+  <li><b>CRUD Commands:</b> <code>SELECT</code> (read), <code>INSERT</code> (create), <code>UPDATE</code> (modify), <code>DELETE</code> (remove).</li>
+  <li><b>Filtering &amp; Grouping:</b> <code>WHERE</code> filters rows, <code>GROUP BY</code> aggregates rows (e.g., <code>COUNT</code>, <code>SUM</code>), and <code>HAVING</code> filters grouped results.</li>
+  <li><b>SQL Joins:</b> Combine related data across tables—<code>INNER JOIN</code> returns matching rows, while <code>LEFT JOIN</code> keeps all rows from the left table even without a match.</li>
+  <li><b>Subqueries &amp; <code>IN</code>:</b> Nest a query inside another query to filter or compute dynamic results.</li>
+</ul>
+
+<pre class="code-block">SELECT c.customer_name, COUNT(o.order_id) AS total_orders
+FROM customers c
+INNER JOIN orders o ON c.customer_id = o.customer_id
+GROUP BY c.customer_name
+HAVING COUNT(o.order_id) &gt; 3;</pre>
+</div>
+</section>
+
+<section>
+<h2>Types of NoSQL Databases</h2>
+<div class="info-box">
+<ul>
+  <li><b>Document Stores (MongoDB, Firestore):</b> Store flexible JSON-like documents—great for web apps and content catalogs.</li>
+  <li><b>Key-Value Stores (Redis, DynamoDB):</b> Ultra-fast lookup by key—widely used for caching, sessions, and leaderboards.</li>
+  <li><b>Column-Family Stores (Apache Cassandra):</b> Built for massive write-heavy workloads like IoT sensors and analytics logs.</li>
+  <li><b>Graph Databases (Neo4j):</b> Store nodes and relationships—ideal for social networks, fraud detection, and recommendations.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>NoSQL Databases</h2>
+<h2>Transactions &amp; ACID Properties</h2>
 <div class="info-box">
-NoSQL databases store flexible and unstructured data.
-They are commonly used in modern web and cloud applications.
-Example: MongoDB stores data in JSON-like documents.
+<p>A <b>transaction</b> groups multiple database operations into a single unit (like transferring money between two bank accounts). Relational databases guarantee reliability using <b>ACID</b>:</p>
+<ul>
+  <li><b>Atomicity:</b> All operations succeed together, or all fail and roll back—no half-completed transfers.</li>
+  <li><b>Consistency:</b> Every transaction moves the database from one valid state to another, obeying all rules and constraints.</li>
+  <li><b>Isolation:</b> Concurrent transactions do not interfere with each other's intermediate data.</li>
+  <li><b>Durability:</b> Once a transaction is committed, the data remains saved even if the server crashes or loses power.</li>
+</ul>
 </div>
 </section>
 
 <section>
-<h2>Transactions & ACID Properties</h2>
+<h2>Performance &amp; Scaling Basics</h2>
 <div class="info-box">
-Databases ensure reliable operations using ACID:
 <ul>
-<li>Atomicity – all or nothing</li>
-<li>Consistency – valid data</li>
-<li>Isolation – operations don’t interfere</li>
-<li>Durability – data remains saved</li>
+  <li><b>Indexing:</b> Creates a fast lookup structure (like a book's index) so queries find rows without scanning the entire table.</li>
+  <li><b>Replication:</b> Copies data to read-only replica servers to handle heavy read traffic and provide failover protection.</li>
+  <li><b>Sharding:</b> Splits a very large database across multiple servers so each server handles a portion of the data.</li>
 </ul>
 </div>
 </section>
@@ -115,19 +225,30 @@ Databases ensure reliable operations using ACID:
 <h2>Why Databases are Important</h2>
 <div class="info-box">
 <ul>
-<li>User login systems</li>
-<li>Online payments</li>
-<li>E-commerce orders</li>
-<li>Application data storage</li>
+  <li>Powering user authentication and profile systems</li>
+  <li>Processing secure online payments and banking ledgers</li>
+  <li>Tracking e-commerce inventory and order history</li>
+  <li>Storing analytics, logs, and AI training datasets</li>
 </ul>
 </div>
 </section>
 
+<section>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
+</section>
+
 <footer>
   <h3>Quantum Valley</h3>
-  <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px; color:#94a3b8;">
     © 2026 Quantum Valley. All Rights Reserved.
   </p>
