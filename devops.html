@@ -5,7 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DevOps | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
-    <!-- Google tag (gtag.js) -->
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -13,6 +14,61 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
+
+<style>
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
+}
+
+.code-block {
+    background: #020617;
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 12px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9rem;
+    color: #7dd3fc;
+    line-height: 1.5;
+}
+
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+</style>
 </head>
 
 <body>
@@ -22,6 +78,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -30,7 +87,7 @@
         <a href="cloud.html">Cloud Computing</a>
         <a href="devops.html">DevOps</a>
         <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="data.html">Data & Analytics</a>
+        <a href="data.html">Data &amp; Analytics</a>
         <a href="ai.html">Artificial Intelligence</a>
 
         <a href="web-architecture.html">Web Architecture</a>
@@ -42,65 +99,130 @@
 </nav>
 
 <header class="hero">
-<h1>DevOps</h1>
-<p class="tagline">Automation and continuous delivery of software systems</p>
+    <h1>DevOps</h1>
+    <p class="tagline">Automation, collaboration, and continuous delivery of software systems</p>
 </header>
 
 <section>
 <h2>What is DevOps?</h2>
 <div class="info-box">
-DevOps is a set of practices that combines software development (Dev) and IT operations (Ops).
-It helps organizations build, test and release software faster and more reliably.
+<p>
+DevOps is a culture and set of engineering practices that bridges <b>Software Development (Dev)</b> and <b>IT Operations (Ops)</b>.
+Instead of developers writing code and handing it off to a separate operations team, DevOps automates building, testing, deploying, and monitoring software so teams can ship updates faster and more reliably.
+</p>
+<p style="margin-top:12px;">
+<b>The DevOps Lifecycle:</b> Plan → Code → Build → Test → Release → Deploy → Operate → Monitor
+</p>
 </div>
 </section>
 
 <section>
-<h2>Version Control (Git & GitHub)</h2>
+<h2>Version Control (Git &amp; GitHub)</h2>
 <div class="info-box">
-Version control tracks changes in code and allows teams to collaborate.
+Version control tracks every change made to source code and lets multiple engineers collaborate without overwriting each other's work.
 <ul>
-<li>Repository – project storage</li>
-<li>Commit – saved change</li>
-<li>Branch – parallel development</li>
-<li>Merge – combine changes</li>
+  <li><b>Repository (Repo):</b> The central folder storing project files and full commit history.</li>
+  <li><b>Commit:</b> A saved snapshot of code changes with a descriptive message.</li>
+  <li><b>Branch:</b> An isolated workspace for building a new feature or bug fix safely.</li>
+  <li><b>Pull Request (PR) &amp; Merge:</b> Reviewing code with teammates before combining a branch into <code>main</code>.</li>
+</ul>
+
+<pre class="code-block">git checkout -b feature/login-page
+git add .
+git commit -m "Add user login form"
+git push origin feature/login-page</pre>
+</div>
+</section>
+
+<section>
+<h2>CI/CD Pipelines</h2>
+<div class="info-box">
+CI/CD automates the path from writing code to running it in production:
+<ul>
+  <li><b>Continuous Integration (CI):</b> Automatically builds the project and runs automated tests whenever new code is pushed.</li>
+  <li><b>Continuous Delivery:</b> Keeps the codebase in a deployable state so releases can go live with a single manual approval.</li>
+  <li><b>Continuous Deployment:</b> Automatically deploys every change that passes all tests directly to production.</li>
+  <li><b>Popular Tools:</b> GitHub Actions, Jenkins, GitLab CI/CD, CircleCI.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>CI/CD Pipeline</h2>
+<h2>Containers (Docker) vs. Virtual Machines</h2>
 <div class="info-box">
-CI/CD automates building and deploying applications.
+<p>
+<b>Docker</b> packages an application along with its runtime, libraries, and dependencies into a lightweight <b>container</b>—eliminating the classic <i>"it works on my machine"</i> problem.
+</p>
+<div class="table-wrap" style="margin-top:14px;">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Virtual Machine (VM)</th>
+      <th>Docker Container</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>OS Overhead</b></td>
+      <td>Includes a full guest operating system</td>
+      <td>Shares the host OS kernel</td>
+    </tr>
+    <tr>
+      <td><b>Size</b></td>
+      <td>Gigabytes (GB)</td>
+      <td>Megabytes (MB)</td>
+    </tr>
+    <tr>
+      <td><b>Startup Time</b></td>
+      <td>Minutes</td>
+      <td>Seconds or milliseconds</td>
+    </tr>
+    <tr>
+      <td><b>Portability</b></td>
+      <td>Heavier to move across environments</td>
+      <td>Runs identically on laptops, servers, and cloud</td>
+    </tr>
+  </tbody>
+</table>
+</div>
+</div>
+</section>
+
+<section>
+<h2>Container Orchestration (Kubernetes)</h2>
+<div class="info-box">
+When an application runs across dozens or hundreds of containers, <b>Kubernetes (K8s)</b> automates their management:
 <ul>
-<li>Continuous Integration – automatically test code</li>
-<li>Continuous Deployment – automatically release updates</li>
+  <li><b>Pods &amp; Nodes:</b> A Pod is the smallest deployable unit (wrapping one or more containers), running on worker servers called Nodes.</li>
+  <li><b>Auto-Scaling:</b> Automatically adds or removes container replicas based on CPU or traffic load.</li>
+  <li><b>Self-Healing:</b> Detects crashed containers and restarts or replaces them automatically.</li>
+  <li><b>Rolling Updates:</b> Deploys new versions gradually with zero downtime and instant rollback if an error occurs.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>Containers (Docker)</h2>
+<h2>Infrastructure as Code (IaC)</h2>
 <div class="info-box">
-Docker packages an application with all dependencies into a container.
-This ensures the application runs the same on every system.
-</div>
-</section>
-
-<section>
-<h2>Orchestration (Kubernetes)</h2>
-<div class="info-box">
-Kubernetes manages multiple containers, scales applications and keeps services running automatically.
-</div>
-</section>
-
-<section>
-<h2>Monitoring & Logging</h2>
-<div class="info-box">
-DevOps uses monitoring tools to track system health.
+Instead of manually clicking through cloud consoles to create servers and networks, IaC defines infrastructure in version-controlled code files:
 <ul>
-<li>Logs – system activity records</li>
-<li>Metrics – CPU, memory, traffic</li>
-<li>Alerts – notifications when errors occur</li>
+  <li><b>Terraform:</b> Provisions cloud infrastructure (VPCs, EC2 instances, databases, load balancers) across AWS, Azure, and GCP.</li>
+  <li><b>Ansible:</b> Automates server configuration, software installation, and patching across fleets of Linux machines.</li>
+  <li><b>Benefit:</b> Reproducible, auditable, and consistent environments across Development, Staging, and Production.</li>
+</ul>
+</div>
+</section>
+
+<section>
+<h2>Monitoring, Logging &amp; Observability</h2>
+<div class="info-box">
+DevOps teams rely on three pillars of observability to keep production systems healthy:
+<ul>
+  <li><b>Logs:</b> Timestamped records of system events and errors (e.g., ELK Stack, Loki).</li>
+  <li><b>Metrics:</b> Numerical measurements like CPU usage, memory, request latency, and error rates (e.g., Prometheus, Grafana).</li>
+  <li><b>Traces:</b> End-to-end tracking of a single user request as it travels across microservices (e.g., Jaeger, OpenTelemetry).</li>
+  <li><b>Alerting:</b> Automated notifications to Slack, email, or PagerDuty before small issues become major outages.</li>
 </ul>
 </div>
 </section>
@@ -109,19 +231,30 @@ DevOps uses monitoring tools to track system health.
 <h2>Why DevOps is Important</h2>
 <div class="info-box">
 <ul>
-<li>Faster software delivery</li>
-<li>Less downtime</li>
-<li>Automatic updates</li>
-<li>Improved reliability</li>
+  <li><b>Faster Delivery:</b> Ship new features and security patches in hours instead of months.</li>
+  <li><b>Higher Reliability:</b> Automated testing and rollbacks drastically reduce production failures.</li>
+  <li><b>Less Downtime:</b> Self-healing infrastructure and proactive monitoring keep services online.</li>
+  <li><b>Scalability:</b> Easily handle growing user traffic with containerized, automated cloud systems.</li>
 </ul>
 </div>
 </section>
 
+<section>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
+</section>
+
 <footer>
   <h3>Quantum Valley</h3>
-  <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px; color:#94a3b8;">
     © 2026 Quantum Valley. All Rights Reserved.
   </p>
