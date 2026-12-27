@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cybersecurity | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
@@ -13,58 +14,100 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
-<style>
 
+<style>
 /* INFO BOX */
-.info-box{
-    background:rgba(15,23,42,0.7);
-    border:1px solid rgba(56,189,248,0.25);
-    border-radius:16px;
-    padding:22px;
-    margin:20px auto;
-    max-width:850px;
-    text-align:left;
-    color:#cbd5e1;
-    line-height:1.7;
+.info-box {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 16px;
+    padding: 22px;
+    margin: 20px auto;
+    max-width: 850px;
+    text-align: left;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* TABLE */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
 }
 
 /* ACCORDION */
-.accordion{
-    max-width:850px;
-    margin:20px auto;
+.accordion {
+    max-width: 850px;
+    margin: 20px auto;
 }
 
-.accordion-item{
-    border:1px solid rgba(56,189,248,0.25);
-    border-radius:12px;
-    margin-bottom:12px;
-    overflow:hidden;
-    background:#020617;
+.accordion-item {
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    background: #020617;
 }
 
-.accordion-title{
-    padding:16px;
-    cursor:pointer;
-    font-weight:bold;
-    color:#38bdf8;
+.accordion-title {
+    padding: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #38bdf8;
 }
 
-.accordion-title:hover{
-    background:#0f172a;
+.accordion-title:hover {
+    background: #0f172a;
 }
 
-.accordion-content{
-    max-height:0;
-    overflow:hidden;
-    transition:0.4s;
-    padding:0 16px;
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+    padding: 0 16px;
+    color: #cbd5e1;
+    line-height: 1.6;
 }
 
-.accordion-item.active .accordion-content{
-    max-height:500px;
-    padding:16px;
+.accordion-item.active .accordion-content {
+    max-height: 500px;
+    padding: 16px;
 }
 
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
 </style>
 </head>
 
@@ -75,6 +118,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -93,46 +137,95 @@
         <a href="login.html">Login</a>
     </div>
 </nav>
+
 <header class="hero">
     <h1>Cybersecurity</h1>
-<p class="tagline">Protecting systems, networks and data from digital attacks</p>
+    <p class="tagline">Protecting systems, networks, and data from digital attacks</p>
 </header>
 
 <!-- WHAT IS CYBERSECURITY -->
 <section>
 <h2>What is Cybersecurity?</h2>
 <div class="info-box">
-Cybersecurity is the practice of protecting computers, networks, applications and data from unauthorized access, attacks and damage.
+Cybersecurity is the practice of defending computers, servers, mobile devices, networks, cloud infrastructure, and sensitive data from unauthorized access, theft, and malicious attacks. It combines technology, processes, and human awareness to keep digital systems safe and resilient.
 </div>
 </section>
 
 <!-- CIA TRIAD -->
 <section>
-<h2>CIA Triad</h2>
+<h2>The CIA Triad (Core Principles)</h2>
 
 <div class="accordion">
 
 <div class="accordion-item">
 <div class="accordion-title">Confidentiality</div>
 <div class="accordion-content">
-Ensures only authorized users can access data. Example: login authentication and encryption.
+Ensures only authorized users can read or access sensitive information. Protected using encryption (AES, TLS/HTTPS), access controls, and strong authentication.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">Integrity</div>
 <div class="accordion-content">
-Ensures data is not modified or tampered with by unauthorized users.
+Ensures data remains accurate and has not been altered or tampered with in transit or storage. Verified using hashing (SHA-256), digital signatures, and audit logs.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">Availability</div>
 <div class="accordion-content">
-Ensures systems and services remain accessible when users need them.
+Ensures systems, applications, and data stay reliably accessible to authorized users when needed. Maintained through backups, redundancy, load balancing, and DDoS protection.
 </div>
 </div>
 
+</div>
+</section>
+
+<!-- COMMON ATTACKS -->
+<section>
+<h2>Common Cyber Attacks</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Attack Type</th>
+      <th>How It Works</th>
+      <th>Primary Defense</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Phishing</b></td>
+      <td>Fake emails, SMS, or websites trick users into revealing passwords or clicking malicious links.</td>
+      <td>MFA, email filtering, user awareness</td>
+    </tr>
+    <tr>
+      <td><b>Ransomware</b></td>
+      <td>Malware encrypts a victim's files and demands payment to restore access.</td>
+      <td>Offline backups, EDR, patching systems</td>
+    </tr>
+    <tr>
+      <td><b>SQL Injection (SQLi)</b></td>
+      <td>Injecting malicious SQL code into input fields to read or modify database records.</td>
+      <td>Parameterized queries / prepared statements</td>
+    </tr>
+    <tr>
+      <td><b>Cross-Site Scripting (XSS)</b></td>
+      <td>Injecting malicious JavaScript into web pages to steal session cookies or hijack accounts.</td>
+      <td>Input validation, output encoding, CSP headers</td>
+    </tr>
+    <tr>
+      <td><b>DDoS Attack</b></td>
+      <td>Flooding a server or network with massive fake traffic to take it offline.</td>
+      <td>Rate limiting, CDN/WAF (e.g., Cloudflare)</td>
+    </tr>
+    <tr>
+      <td><b>Man-in-the-Middle (MitM)</b></td>
+      <td>Intercepting communication between two parties (often on unsecured public Wi-Fi).</td>
+      <td>HTTPS/TLS encryption, VPN</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
@@ -143,30 +236,30 @@ Ensures systems and services remain accessible when users need them.
 <div class="accordion">
 
 <div class="accordion-item">
-<div class="accordion-title">Password</div>
+<div class="accordion-title">Passwords</div>
 <div class="accordion-content">
-Basic login authentication using username and password.
+Something you know. Should be long, unique for every account, and stored using a trusted password manager.
 </div>
 </div>
 
 <div class="accordion-item">
-<div class="accordion-title">OTP (One Time Password)</div>
+<div class="accordion-title">OTP (One-Time Password)</div>
 <div class="accordion-content">
-Temporary verification code sent to mobile or email.
+Temporary verification code generated by an authenticator app (TOTP) or sent via SMS/email for single-use login confirmation.
 </div>
 </div>
 
 <div class="accordion-item">
-<div class="accordion-title">Biometrics</div>
+<div class="accordion-title">Biometrics &amp; Passkeys</div>
 <div class="accordion-content">
-Fingerprint, face recognition or iris scan verification.
+Something you are (fingerprint, face scan) or cryptographic Passkeys tied to your device—phishing-resistant and faster than traditional passwords.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">MFA (Multi-Factor Authentication)</div>
 <div class="accordion-content">
-Combines multiple authentication methods for stronger security.
+Combines two or more independent factors (e.g., password + authenticator app), blocking the vast majority of automated account takeovers.
 </div>
 </div>
 
@@ -175,90 +268,134 @@ Combines multiple authentication methods for stronger security.
 
 <!-- SECURITY LAYERS -->
 <section>
-<h2>Security Layers</h2>
+<h2>Defense-in-Depth (Security Layers)</h2>
 
 <div class="accordion">
 
 <div class="accordion-item">
 <div class="accordion-title">Network Security</div>
 <div class="accordion-content">
-Protects internal network using firewalls and monitoring systems.
+Protects internal networks and traffic using firewalls, VLAN segmentation, VPNs, and intrusion detection systems.
 </div>
 </div>
 
 <div class="accordion-item">
-<div class="accordion-title">Application Security</div>
+<div class="accordion-title">Application Security (AppSec)</div>
 <div class="accordion-content">
-Secures software and web applications from vulnerabilities.
+Secures web and mobile apps against vulnerabilities like the OWASP Top 10 through secure coding, code reviews, and Web Application Firewalls (WAF).
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">Endpoint Security</div>
 <div class="accordion-content">
-Protects user devices like laptops, mobiles and servers.
+Protects user devices such as laptops, servers, and smartphones using Endpoint Detection &amp; Response (EDR), disk encryption, and OS patching.
 </div>
 </div>
 
+<div class="accordion-item">
+<div class="accordion-title">Cloud Security &amp; Zero Trust</div>
+<div class="accordion-content">
+Secures cloud workloads with least-privilege IAM policies, encrypted storage, and a "Never Trust, Always Verify" Zero Trust architecture.
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- RED VS BLUE TEAM -->
+<section>
+<h2>Cybersecurity Teams &amp; Roles</h2>
+<div class="info-box">
+<ul>
+  <li><b>Red Team (Offensive):</b> Ethical hackers and penetration testers who simulate real-world attacks to uncover weaknesses before malicious actors do.</li>
+  <li><b>Blue Team (Defensive):</b> SOC analysts and security engineers who monitor systems, investigate alerts, harden infrastructure, and respond to incidents.</li>
+  <li><b>Purple Team (Collaborative):</b> Bridges Red and Blue teams so attack simulations directly improve detection rules and defenses.</li>
+</ul>
 </div>
 </section>
 
 <!-- SECURITY TOOLS -->
 <section>
-<h2>Security Tools</h2>
+<h2>Industry Security Tools</h2>
 
 <div class="accordion">
 
 <div class="accordion-item">
-<div class="accordion-title">SIEM</div>
+<div class="accordion-title">SIEM (Security Information &amp; Event Management)</div>
 <div class="accordion-content">
-Security Information and Event Management tools analyze logs and detect threats.
+Collects and correlates logs across servers, firewalls, and apps to detect threats in real time. Examples: Splunk, Microsoft Sentinel, Wazuh.
 </div>
 </div>
 
 <div class="accordion-item">
-<div class="accordion-title">IDS / IPS</div>
+<div class="accordion-title">IDS / IPS &amp; Firewalls</div>
 <div class="accordion-content">
-Detects and prevents suspicious network activity and attacks.
+Filters incoming/outgoing traffic and detects or blocks suspicious network patterns. Examples: pfSense, Snort, Suricata, Cloudflare WAF.
 </div>
 </div>
 
 <div class="accordion-item">
-<div class="accordion-title">Firewall</div>
+<div class="accordion-title">Packet &amp; Network Analysis</div>
 <div class="accordion-content">
-Controls incoming and outgoing network traffic.
+Inspects live network traffic and open ports to diagnose security issues. Examples: Wireshark, Nmap.
 </div>
 </div>
 
 <div class="accordion-item">
-<div class="accordion-title">Antivirus</div>
+<div class="accordion-title">Penetration Testing &amp; Vulnerability Scanners</div>
 <div class="accordion-content">
-Detects and removes malicious software from systems.
+Used by security professionals to test web apps and networks for flaws. Examples: Burp Suite, Metasploit, OWASP ZAP, Nessus.
 </div>
 </div>
 
 </div>
 </section>
 
+<!-- BEST PRACTICES -->
+<section>
+<h2>Essential Security Best Practices</h2>
+<div class="info-box">
+<ul>
+  <li>Enable <b>Multi-Factor Authentication (MFA)</b> on all critical accounts.</li>
+  <li>Keep operating systems, browsers, and software <b>updated</b> to patch known vulnerabilities.</li>
+  <li>Follow the <b>Principle of Least Privilege</b>—grant users and apps only the permissions they strictly need.</li>
+  <li>Maintain regular, encrypted <b>offline or cloud backups</b> (3-2-1 backup rule).</li>
+  <li>Verify sender addresses and URLs carefully before entering credentials or downloading attachments.</li>
+</ul>
+</div>
+</section>
+
+<section>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
+</section>
+
 <footer>
-<h3>Quantum Valley</h3>
-<p>Technology Learning & Innovation Platform</p>
-<p>Email: ravitejajavvadi25@gmail.com</p>
-<p>Location: Hyderabad, India</p>
-<p style="margin-top:20px; color:#94a3b8;">
-© 2026 Quantum Valley. All Rights Reserved.
-</p>
+  <h3>Quantum Valley</h3>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
+  <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
+  <p style="margin-top:20px; color:#94a3b8;">
+    © 2026 Quantum Valley. All Rights Reserved.
+  </p>
 </footer>
 
 <script>
 function toggleMenu(){
-document.querySelector(".nav-links").classList.toggle("active");
+    document.querySelector(".nav-links").classList.toggle("active");
 }
 
-document.querySelectorAll(".accordion-title").forEach(item=>{
-item.addEventListener("click",()=>{
-item.parentElement.classList.toggle("active");
-});
+document.querySelectorAll(".accordion-title").forEach(item => {
+    item.addEventListener("click", () => {
+        item.parentElement.classList.toggle("active");
+    });
 });
 </script>
 
