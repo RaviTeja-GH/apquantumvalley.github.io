@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Operating Systems & Linux | Quantum Valley</title>
+<title>Operating Systems &amp; Linux | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
-    <!-- Google tag (gtag.js) -->
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -13,6 +14,61 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
+
+<style>
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
+}
+
+.code-block {
+    background: #020617;
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-top: 12px;
+    overflow-x: auto;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 0.9rem;
+    color: #7dd3fc;
+    line-height: 1.5;
+}
+
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+</style>
 </head>
 
 <body>
@@ -22,6 +78,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -30,7 +87,7 @@
         <a href="cloud.html">Cloud Computing</a>
         <a href="devops.html">DevOps</a>
         <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="data.html">Data & Analytics</a>
+        <a href="data.html">Data &amp; Analytics</a>
         <a href="ai.html">Artificial Intelligence</a>
 
         <a href="web-architecture.html">Web Architecture</a>
@@ -42,94 +99,176 @@
 </nav>
 
 <header class="hero">
-<h1>Operating Systems & Linux</h1>
-<p class="tagline">The software that controls computers and servers</p>
+    <h1>Operating Systems &amp; Linux</h1>
+    <p class="tagline">The core software that powers computers, servers, and the cloud</p>
 </header>
 
 <section>
 <h2>What is an Operating System?</h2>
 <div class="info-box">
-An Operating System (OS) is system software that manages computer hardware and allows applications to run.
-It acts as a bridge between the user and the computer hardware.
-Examples: Windows, Linux, macOS, Android.
+An <b>Operating System (OS)</b> is system software that manages computer hardware (CPU, RAM, storage, network) and provides a platform for applications to run.
+It acts as the bridge between users, applications, and physical hardware.
+Common examples include <b>Linux</b>, <b>Windows</b>, <b>macOS</b>, and <b>Android</b>.
 </div>
 </section>
 
 <section>
-<h2>Kernel and User Space</h2>
+<h2>Kernel vs. User Space</h2>
 <div class="info-box">
 <ul>
-<li><b>Kernel:</b> Core part of OS that directly controls hardware (CPU, memory, disk)</li>
-<li><b>User Space:</b> Programs and applications used by users</li>
+  <li><b>Kernel:</b> The core of the OS that runs with full hardware privileges—managing CPU scheduling, memory allocation, device drivers, and file systems.</li>
+  <li><b>User Space:</b> The restricted layer where everyday programs, web browsers, databases, and user scripts run safely without crashing the entire system.</li>
+  <li><b>Shell:</b> The command-line interface (such as <code>bash</code> or <code>zsh</code>) that translates user commands into instructions for the OS.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>Why Linux is Important</h2>
-<div class="info-box">
-Linux is the most widely used operating system in servers and cloud computing.
-Most websites, applications and cloud platforms run on Linux servers.
-</div>
-</section>
-
-<section>
-<h2>Linux Distributions</h2>
+<h2>Why Linux Dominates Servers &amp; Cloud</h2>
 <div class="info-box">
 <ul>
-<li>Ubuntu</li>
-<li>CentOS</li>
-<li>Red Hat Enterprise Linux</li>
-<li>Debian</li>
+  <li><b>Open Source &amp; Free:</b> Anyone can inspect, customize, and deploy Linux without heavy licensing costs.</li>
+  <li><b>Stability &amp; Uptime:</b> Linux servers routinely run for months or years without needing a reboot.</li>
+  <li><b>Lightweight &amp; Fast:</b> Runs efficiently on everything from tiny IoT devices to massive cloud clusters and supercomputers.</li>
+  <li><b>Security:</b> Strong user/permission isolation and rapid community security patching.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>Basic Terminal Commands</h2>
+<h2>Popular Linux Distributions (Distros)</h2>
 <div class="info-box">
 <ul>
-<li><b>pwd</b> – show current directory</li>
-<li><b>ls</b> – list files</li>
-<li><b>cd</b> – change directory</li>
-<li><b>mkdir</b> – create folder</li>
-<li><b>rm</b> – delete files</li>
+  <li><b>Ubuntu:</b> Beginner-friendly and widely used for both desktops and cloud servers (uses <code>apt</code>).</li>
+  <li><b>Debian:</b> Known for rock-solid stability; serves as the foundation for Ubuntu (uses <code>apt</code>).</li>
+  <li><b>Red Hat Enterprise Linux (RHEL):</b> Commercial enterprise standard with long-term support (uses <code>dnf</code> / <code>yum</code>).</li>
+  <li><b>Rocky Linux / AlmaLinux:</b> Community-driven, RHEL-compatible replacements for traditional CentOS.</li>
+  <li><b>Kali Linux:</b> Specialized distribution preloaded with cybersecurity and penetration testing tools.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>Users and Permissions</h2>
+<h2>Linux File System Hierarchy</h2>
 <div class="info-box">
+Unlike Windows (which uses <code>C:\</code>, <code>D:\</code>), everything in Linux starts from a single root directory (<code>/</code>):
 <ul>
-<li>root user – administrator</li>
-<li>chmod – change permissions</li>
-<li>chown – change ownership</li>
+  <li><b><code>/</code> (Root):</b> Top-level directory of the entire file system.</li>
+  <li><b><code>/home</code>:</b> Personal directories for regular users (e.g., <code>/home/ravi</code>).</li>
+  <li><b><code>/etc</code>:</b> System-wide configuration files (network, SSH, Nginx, users).</li>
+  <li><b><code>/var</code>:</b> Variable data such as application and system logs (<code>/var/log</code>).</li>
+  <li><b><code>/bin</code> &amp; <code>/usr/bin</code>:</b> Essential executable commands and user programs.</li>
+  <li><b><code>/tmp</code>:</b> Temporary files cleared automatically on reboot.</li>
 </ul>
 </div>
 </section>
 
 <section>
-<h2>Processes and Services</h2>
-<div class="info-box">
-Linux runs many processes in the background called services.
-These services keep servers and applications running continuously.
+<h2>Essential Linux Terminal Commands</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Command</th>
+      <th>What It Does</th>
+      <th>Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>pwd</code></td>
+      <td>Print current working directory</td>
+      <td><code>pwd</code></td>
+    </tr>
+    <tr>
+      <td><code>ls</code></td>
+      <td>List files and folders (<code>-la</code> shows hidden files &amp; permissions)</td>
+      <td><code>ls -la</code></td>
+    </tr>
+    <tr>
+      <td><code>cd</code></td>
+      <td>Change directory</td>
+      <td><code>cd /var/log</code></td>
+    </tr>
+    <tr>
+      <td><code>mkdir</code> / <code>rm</code></td>
+      <td>Create a folder / delete files or folders (<code>-r</code> for recursive)</td>
+      <td><code>mkdir projects</code></td>
+    </tr>
+    <tr>
+      <td><code>cp</code> / <code>mv</code></td>
+      <td>Copy or move/rename files</td>
+      <td><code>cp app.conf app.bak</code></td>
+    </tr>
+    <tr>
+      <td><code>cat</code> / <code>tail -f</code></td>
+      <td>View file contents / watch live log updates in real time</td>
+      <td><code>tail -f /var/log/syslog</code></td>
+    </tr>
+    <tr>
+      <td><code>grep</code></td>
+      <td>Search for specific text patterns inside files or logs</td>
+      <td><code>grep "ERROR" app.log</code></td>
+    </tr>
+    <tr>
+      <td><code>df -h</code> / <code>free -h</code></td>
+      <td>Check disk space usage and available RAM</td>
+      <td><code>df -h</code></td>
+    </tr>
+    <tr>
+      <td><code>ps aux</code> / <code>top</code></td>
+      <td>View running processes and live CPU/memory usage</td>
+      <td><code>ps aux | grep nginx</code></td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
 <section>
-<h2>Remote Access (SSH)</h2>
+<h2>Users, Permissions &amp; Package Management</h2>
 <div class="info-box">
-SSH (Secure Shell) allows you to remotely connect to a server securely using the internet.
-It is the primary way engineers manage cloud servers.
+<ul>
+  <li><b><code>root</code> &amp; <code>sudo</code>:</b> <code>root</code> is the superuser; <code>sudo</code> lets authorized users run single commands with administrator privileges safely.</li>
+  <li><b>File Permissions (<code>chmod</code>):</b> Controlled for <b>Owner</b>, <b>Group</b>, and <b>Others</b> using Read (<code>r=4</code>), Write (<code>w=2</code>), and Execute (<code>x=1</code>). For example, <code>chmod 755 script.sh</code> gives the owner full access (7) and everyone else read+execute (5).</li>
+  <li><b>Ownership (<code>chown</code>):</b> Changes the user and group that own a file or folder.</li>
+  <li><b>Package Managers:</b> Install and update software from official repositories (e.g., <code>sudo apt update &amp;&amp; sudo apt install nginx</code> on Ubuntu/Debian).</li>
+</ul>
 </div>
+</section>
+
+<section>
+<h2>Processes, Services &amp; Remote Access (SSH)</h2>
+<div class="info-box">
+<ul>
+  <li><b>System Services (<code>systemd</code>):</b> Background daemons like web servers and databases are managed using <code>systemctl</code> (start, stop, restart, status).</li>
+  <li><b>SSH (Secure Shell):</b> Encrypted protocol (default port 22) used by engineers to remotely connect to and manage Linux servers over the internet.</li>
+</ul>
+
+<pre class="code-block"># Check if Nginx web server is running
+sudo systemctl status nginx
+
+# Connect to a remote Linux server via SSH
+ssh username@server-ip-address</pre>
+</div>
+</section>
+
+<section>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
 </section>
 
 <footer>
   <h3>Quantum Valley</h3>
-  <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px; color:#94a3b8;">
     © 2026 Quantum Valley. All Rights Reserved.
   </p>
