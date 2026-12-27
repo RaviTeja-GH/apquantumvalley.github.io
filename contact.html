@@ -1,13 +1,74 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Quantum Valley</title>
+<title>Contact | Quantum Valley — Domain For Sale</title>
 
 <link rel="stylesheet" href="style.css?v=3">
-    <!-- Google tag (gtag.js) -->
+
+<style>
+  .domain-notice-box {
+    max-width: 720px;
+    margin: 20px auto 0;
+    padding: 14px 18px;
+    background: linear-gradient(90deg, #0f172a, #1e293b);
+    color: #f8fafc;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    text-align: center;
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+
+  .domain-sale-badge {
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #0f172a;
+    font-weight: 700;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 3px 10px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+
+  .domain-notice-box p {
+    margin: 4px 0;
+    font-size: 0.92rem;
+    line-height: 1.5;
+  }
+
+  .domain-notice-disclaimer {
+    font-size: 0.82rem !important;
+    color: #cbd5e1;
+  }
+
+  .inquiry-select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 14px;
+    border-radius: 6px;
+    border: 1px solid #334155;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-size: 1rem;
+  }
+
+  .footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+  }
+</style>
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -20,7 +81,6 @@
 <body>
 
 <!-- NAVBAR -->
-
 <nav>
     <div class="menu-toggle" onclick="toggleMenu()">☰</div>
 
@@ -46,61 +106,73 @@
 </nav>
 
 <!-- HEADER -->
-
 <header class="hero">
     <h1>Contact Quantum Valley</h1>
-<p class="tagline">We would love to hear from you</p>
+    <p class="tagline">Domain Purchase Inquiries & General Messages</p>
+
+    <div class="domain-notice-box">
+      <span class="domain-sale-badge">Domain For Sale</span>
+      <p>Interested in purchasing this domain? Use the form below or email <strong>ravitejajavvadi25@gmail.com</strong>.</p>
+      <p class="domain-notice-disclaimer">
+        <strong>Disclaimer:</strong> This website and domain are independently owned and are not affiliated with any organization, company, or government entity.
+      </p>
+    </div>
 </header>
 
 <!-- CONTACT FORM -->
-
 <section class="section contact-section">
 
 <h2>Send a Message</h2>
 
 <form action="https://formspree.io/f/meelpkgr" method="POST" target="hidden_iframe">
-<input type="text" name="name" placeholder="Your Name" required>
+  <select name="inquiry_type" class="inquiry-select" required>
+    <option value="Domain Purchase Inquiry" selected>Domain Purchase Inquiry</option>
+    <option value="General Inquiry">General Inquiry</option>
+    <option value="Feedback / Other">Feedback / Other</option>
+  </select>
 
-<input type="email" name="email" placeholder="Your Email" required>
+  <input type="text" name="name" placeholder="Your Name" required>
 
-<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-<input type="hidden" name="_next" value="https://apquantumvalley.github.io/quantum-valley/success.html">
-<button type="submit">Send Message</button>
+  <input type="email" name="email" placeholder="Your Email" required>
+
+  <textarea name="message" rows="5" placeholder="Your Message (or domain offer details)" required></textarea>
+  <input type="hidden" name="_next" value="https://apquantumvalley.github.io/quantum-valley/success.html">
+  <button type="submit">Send Message</button>
     
-<p style="margin-top:10px; color:#94a3b8;">
-After submission you will receive confirmation.
-</p>
+  <p style="margin-top:10px; color:#94a3b8;">
+    After submission you will receive confirmation.
+  </p>
 
-    <iframe name="hidden_iframe" style="display:none;"></iframe>
+  <iframe name="hidden_iframe" style="display:none;"></iframe>
 
-<script>
-const form = document.querySelector("form");
+  <script>
+  const form = document.querySelector("form");
 
-form.addEventListener("submit", function(){
-    setTimeout(()=>{
-        window.location.href="success.html";
-    },800);
-});
-</script>
+  form.addEventListener("submit", function(){
+      setTimeout(()=>{
+          window.location.href="success.html";
+      },800);
+  });
+  </script>
 </form>
 
 </section>
 
 <!-- FOOTER -->
-
 <footer>
   <h3>Quantum Valley</h3>
   <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Domain Inquiries: ravitejajavvadi25@gmail.com</p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice & Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px;">© 2026 Quantum Valley. All Rights Reserved.</p>
 </footer>
 
-<!-- SAVE MESSAGE TO DASHBOARD -->
-
-
 <!-- MOBILE MENU -->
-
 <script>
 function toggleMenu(){
     document.querySelector(".nav-links").classList.toggle("active");
