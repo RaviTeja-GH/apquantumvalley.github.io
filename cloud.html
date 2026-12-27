@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Cloud Computing | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
@@ -13,58 +14,100 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
-<style>
 
+<style>
 /* INFO BOX */
-.info-box{
-    background:rgba(15,23,42,0.7);
-    border:1px solid rgba(56,189,248,0.25);
-    border-radius:16px;
-    padding:22px;
-    margin:20px auto;
-    max-width:850px;
-    text-align:left;
-    color:#cbd5e1;
-    line-height:1.7;
+.info-box {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 16px;
+    padding: 22px;
+    margin: 20px auto;
+    max-width: 850px;
+    text-align: left;
+    color: #cbd5e1;
+    line-height: 1.7;
+}
+
+/* TABLE */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
 }
 
 /* ACCORDION */
-.accordion{
-    max-width:850px;
-    margin:20px auto;
+.accordion {
+    max-width: 850px;
+    margin: 20px auto;
 }
 
-.accordion-item{
-    border:1px solid rgba(56,189,248,0.25);
-    border-radius:12px;
-    margin-bottom:12px;
-    overflow:hidden;
-    background:#020617;
+.accordion-item {
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    background: #020617;
 }
 
-.accordion-title{
-    padding:16px;
-    cursor:pointer;
-    font-weight:bold;
-    color:#38bdf8;
+.accordion-title {
+    padding: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #38bdf8;
 }
 
-.accordion-title:hover{
-    background:#0f172a;
+.accordion-title:hover {
+    background: #0f172a;
 }
 
-.accordion-content{
-    max-height:0;
-    overflow:hidden;
-    transition:0.4s;
-    padding:0 16px;
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+    padding: 0 16px;
+    color: #cbd5e1;
+    line-height: 1.6;
 }
 
-.accordion-item.active .accordion-content{
-    max-height:500px;
-    padding:16px;
+.accordion-item.active .accordion-content {
+    max-height: 500px;
+    padding: 16px;
 }
 
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
 </style>
 </head>
 
@@ -75,6 +118,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -93,17 +137,55 @@
         <a href="login.html">Login</a>
     </div>
 </nav>
+
 <header class="hero">
     <h1>Cloud Computing</h1>
-<p class="tagline">Delivering computing services over the internet</p>
+    <p class="tagline">On-demand delivery of IT resources over the internet</p>
 </header>
 
 <!-- WHAT IS CLOUD -->
 <section>
 <h2>What is Cloud Computing?</h2>
 <div class="info-box">
-Cloud computing provides servers, storage, databases and software over the internet instead of physical hardware.  
-Users can access services from anywhere using a browser or application.
+Cloud computing is the on-demand delivery of servers, storage, databases, networking, and software over the internet with pay-as-you-go pricing. Instead of buying, owning, and maintaining physical data centers, organizations rent computing power from cloud providers and scale resources up or down in minutes.
+</div>
+</section>
+
+<!-- SERVICE MODELS -->
+<section>
+<h2>Cloud Service Models (IaaS, PaaS, SaaS)</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Model</th>
+      <th>What You Manage</th>
+      <th>Examples</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>IaaS</b> (Infrastructure as a Service)</td>
+      <td>OS, runtime, apps, and data (provider manages physical servers &amp; networking).</td>
+      <td>AWS EC2, Azure VMs, Google Compute Engine</td>
+    </tr>
+    <tr>
+      <td><b>PaaS</b> (Platform as a Service)</td>
+      <td>Your application code and data (provider manages servers, OS, and scaling).</td>
+      <td>AWS Elastic Beanstalk, Heroku, Azure App Service</td>
+    </tr>
+    <tr>
+      <td><b>SaaS</b> (Software as a Service)</td>
+      <td>Nothing—just use the ready-to-run software in a browser.</td>
+      <td>Gmail, Microsoft 365, Salesforce, Zoom</td>
+    </tr>
+    <tr>
+      <td><b>Serverless (FaaS)</b></td>
+      <td>Individual functions that run only when triggered (pay per execution).</td>
+      <td>AWS Lambda, Azure Functions, Cloud Functions</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
@@ -116,22 +198,28 @@ Users can access services from anywhere using a browser or application.
 <div class="accordion-item">
 <div class="accordion-title">Public Cloud</div>
 <div class="accordion-content">
-Services are available over the internet and shared among multiple users.  
-Example: AWS, Azure, Google Cloud.
+Infrastructure is owned and operated by a third-party cloud provider and delivered over the public internet. Multiple customers share the underlying hardware securely. Examples: AWS, Microsoft Azure, Google Cloud.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">Private Cloud</div>
 <div class="accordion-content">
-Dedicated cloud environment used by a single organization for higher security.
+Dedicated cloud environment used exclusively by a single organization. Often chosen by banks, healthcare, and regulated industries for strict compliance and control.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">Hybrid Cloud</div>
 <div class="accordion-content">
-Combination of public and private cloud allowing data and applications to move between them.
+Combines on-premises private infrastructure with public cloud services, allowing data and applications to move between them for flexibility and disaster recovery.
+</div>
+</div>
+
+<div class="accordion-item">
+<div class="accordion-title">Multi-Cloud</div>
+<div class="accordion-content">
+Using two or more public cloud providers (e.g., AWS + Google Cloud) simultaneously to avoid vendor lock-in and pick the best services from each platform.
 </div>
 </div>
 
@@ -147,73 +235,134 @@ Combination of public and private cloud allowing data and applications to move b
 <div class="accordion-item">
 <div class="accordion-title">Object Storage</div>
 <div class="accordion-content">
-Stores files like images, videos and backups. Example: AWS S3.
+Stores unstructured data like images, videos, logs, and backups as objects with metadata. Highly scalable and durable. Examples: AWS S3, Azure Blob Storage, Google Cloud Storage.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">Block Storage</div>
 <div class="accordion-content">
-Used for operating systems and databases. Example: AWS EBS.
+Splits data into fixed-size blocks and attaches to virtual machines like a physical hard drive. Ideal for operating systems and high-performance databases. Examples: AWS EBS, Azure Managed Disks.
 </div>
 </div>
 
 <div class="accordion-item">
 <div class="accordion-title">File Storage</div>
 <div class="accordion-content">
-Shared file system accessed by multiple machines. Example: network file shares.
+Shared hierarchical file system (folders and files) accessed simultaneously by multiple servers over a network. Examples: AWS EFS, Azure Files.
 </div>
 </div>
 
 </div>
 </section>
 
-<!-- EXAMPLE SERVICES -->
+<!-- CORE CONCEPTS -->
 <section>
-<h2>Example Cloud Services</h2>
+<h2>Core Cloud Architecture Concepts</h2>
 <div class="info-box">
 <ul>
-<li><b>AWS EC2:</b> Virtual servers in cloud</li>
-<li><b>AWS S3:</b> Storage service</li>
-<li><b>Azure Virtual Machine:</b> Microsoft cloud server</li>
-<li><b>Google Compute Engine:</b> Google cloud server</li>
+  <li><b>Regions &amp; Availability Zones (AZs):</b> A Region is a geographic area (e.g., Hyderabad, Mumbai, US-East), and AZs are isolated data centers inside that region for fault tolerance.</li>
+  <li><b>Virtualization &amp; Containers:</b> Running multiple isolated virtual machines or lightweight Docker containers on a single physical server.</li>
+  <li><b>Load Balancing:</b> Distributing incoming user traffic evenly across multiple servers so no single server gets overwhelmed.</li>
+  <li><b>Auto-Scaling:</b> Automatically adding servers during traffic spikes and removing them when traffic drops to save costs.</li>
+  <li><b>IAM (Identity &amp; Access Management):</b> Controlling who can access which cloud resources using roles, permissions, and least-privilege policies.</li>
 </ul>
+</div>
+</section>
+
+<!-- PROVIDER COMPARISON -->
+<section>
+<h2>Major Cloud Providers &amp; Equivalent Services</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Category</th>
+      <th>AWS</th>
+      <th>Microsoft Azure</th>
+      <th>Google Cloud (GCP)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Virtual Servers</b></td>
+      <td>EC2</td>
+      <td>Azure Virtual Machines</td>
+      <td>Compute Engine</td>
+    </tr>
+    <tr>
+      <td><b>Object Storage</b></td>
+      <td>Amazon S3</td>
+      <td>Azure Blob Storage</td>
+      <td>Cloud Storage</td>
+    </tr>
+    <tr>
+      <td><b>Managed SQL DB</b></td>
+      <td>Amazon RDS</td>
+      <td>Azure SQL Database</td>
+      <td>Cloud SQL</td>
+    </tr>
+    <tr>
+      <td><b>Serverless</b></td>
+      <td>AWS Lambda</td>
+      <td>Azure Functions</td>
+      <td>Cloud Functions</td>
+    </tr>
+    <tr>
+      <td><b>Kubernetes</b></td>
+      <td>Amazon EKS</td>
+      <td>Azure AKS</td>
+      <td>Google GKE</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
 <!-- WHY COMPANIES USE CLOUD -->
 <section>
-<h2>Why Companies Use Cloud</h2>
+<h2>Why Companies Use the Cloud</h2>
 <div class="info-box">
 <ul>
-<li>Reduced infrastructure cost</li>
-<li>High uptime and reliability</li>
-<li>Scalability during traffic spikes</li>
-<li>Automatic backups</li>
-<li>Remote access for employees</li>
+  <li><b>Cost Efficiency:</b> Convert heavy upfront hardware costs (CapEx) into flexible pay-as-you-go usage (OpEx).</li>
+  <li><b>Global Reach:</b> Deploy applications close to users worldwide in minutes.</li>
+  <li><b>High Availability:</b> Built-in redundancy, automated backups, and disaster recovery.</li>
+  <li><b>Elasticity &amp; Speed:</b> Instantly handle sudden traffic surges without waiting weeks for new servers.</li>
+  <li><b>Remote Collaboration:</b> Teams can securely build, test, and manage systems from anywhere.</li>
 </ul>
 </div>
 </section>
 
+<section>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
+</section>
+
 <footer>
-<h3>Quantum Valley</h3>
-<p>Technology Learning & Innovation Platform</p>
-<p>Email: ravitejajavvadi25@gmail.com</p>
-<p>Location: Hyderabad, India</p>
-<p style="margin-top:20px; color:#94a3b8;">
-© 2026 Quantum Valley. All Rights Reserved.
-</p>
+  <h3>Quantum Valley</h3>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
+  <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
+  <p style="margin-top:20px; color:#94a3b8;">
+    © 2026 Quantum Valley. All Rights Reserved.
+  </p>
 </footer>
 
 <script>
 function toggleMenu(){
-document.querySelector(".nav-links").classList.toggle("active");
+    document.querySelector(".nav-links").classList.toggle("active");
 }
 
-document.querySelectorAll(".accordion-title").forEach(item=>{
-item.addEventListener("click",()=>{
-item.parentElement.classList.toggle("active");
-});
+document.querySelectorAll(".accordion-title").forEach(item => {
+    item.addEventListener("click", () => {
+        item.parentElement.classList.toggle("active");
+    });
 });
 </script>
 
