@@ -7,128 +7,213 @@
 <link rel="stylesheet" href="style.css?v=3">
 
 <style>
-
 /* page layout */
-.roadmap-container{
-max-width:1000px;
-margin:40px auto;
-padding:20px;
+.roadmap-container {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
 }
 
 /* roadmap card */
-.roadmap{
-background:#020617;
-border:1px solid rgba(56,189,248,0.25);
-border-radius:16px;
-padding:25px;
-margin:25px 0;
-box-shadow:0 0 18px rgba(56,189,248,0.15);
+.roadmap {
+  background: #020617;
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 16px;
+  padding: 25px;
+  margin: 25px 0;
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.15);
 }
 
-.roadmap h3{
-color:#38bdf8;
-margin-bottom:15px;
+.roadmap h3 {
+  color: #38bdf8;
+  margin-bottom: 6px;
+}
+
+.roadmap-desc {
+  color: #94a3b8;
+  font-size: 0.92rem;
+  margin-bottom: 16px;
 }
 
 /* stages */
-.stage{
-margin:15px 0;
-padding:12px 16px;
-border-left:4px solid #38bdf8;
-background:#0f172a;
-border-radius:8px;
+.stage {
+  margin: 14px 0;
+  padding: 12px 16px;
+  border-left: 4px solid #38bdf8;
+  background: #0f172a;
+  border-radius: 8px;
+  line-height: 1.55;
 }
 
-.stage b{
-color:#22d3ee;
+.stage b {
+  color: #22d3ee;
 }
 
+.stage-cert {
+  border-left-color: #f59e0b;
+}
+
+.stage-cert b {
+  color: #fbbf24;
+}
+
+.footer-disclaimer {
+  max-width: 720px;
+  margin: 16px auto 0;
+  padding: 12px 16px;
+  background-color: rgba(148, 163, 184, 0.1);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
 </style>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LDPKCEGY59');
+</script>
 </head>
 
 <body>
 
 <!-- NAVBAR -->
 <nav>
-<div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    <div class="menu-toggle" onclick="toggleMenu()">☰</div>
 
-<div class="nav-links">
-<a href="index.html">Home</a>
-<a href="roadmap.html">Roadmaps</a>
-<a href="ai.html">Artificial Intelligence</a>
-<a href="cybersecurity.html">Cybersecurity</a>
-<a href="cloud.html">Cloud Computing</a>
-<a href="contact.html">Contact</a>
-</div>
+    <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
+
+        <a href="networking.html">Networking</a>
+        <a href="linux.html">Linux / OS</a>
+        <a href="databases.html">Databases</a>
+
+        <a href="cloud.html">Cloud Computing</a>
+        <a href="devops.html">DevOps</a>
+        <a href="cybersecurity.html">Cybersecurity</a>
+        <a href="data.html">Data & Analytics</a>
+        <a href="ai.html">Artificial Intelligence</a>
+
+        <a href="web-architecture.html">Web Architecture</a>
+        <a href="quantum.html">Quantum Computing</a>
+
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+    </div>
 </nav>
 
-<header>
-<h1>Technology Learning Roadmaps</h1>
-<p class="tagline">Follow step-by-step paths to become industry ready</p>
+<header class="hero">
+    <h1>Technology Learning Roadmaps</h1>
+    <p class="tagline">Follow step-by-step paths to become industry ready</p>
 </header>
 
 <div class="roadmap-container">
 
 <!-- CYBERSECURITY -->
 <div class="roadmap">
-<h3>Cybersecurity Roadmap</h3>
+  <h3>1. Cybersecurity Roadmap</h3>
+  <p class="roadmap-desc">Protect networks, systems, and applications from modern threats.</p>
 
-<div class="stage"><b>Beginner:</b> Computer basics, Networking basics, OSI model, IP address, DNS</div>
-
-<div class="stage"><b>Intermediate:</b> Linux commands, Firewalls, Wireshark, Vulnerability scanning</div>
-
-<div class="stage"><b>Advanced:</b> Penetration testing, Web attacks (XSS, SQL Injection), Privilege escalation</div>
-
+  <div class="stage"><b>Beginner:</b> Computer fundamentals, Networking basics (OSI model, TCP/IP, DNS, HTTP/HTTPS), Operating Systems (Windows &amp; Linux).</div>
+  <div class="stage"><b>Intermediate:</b> Linux CLI &amp; Bash scripting, Firewalls, Wireshark packet analysis, Nmap scanning, SIEM tools (Splunk / Wazuh), OWASP Top 10.</div>
+  <div class="stage"><b>Advanced:</b> Penetration testing (Burp Suite, Metasploit), Web attacks (XSS, SQL Injection, CSRF), Privilege escalation, Incident response &amp; Cloud security.</div>
+  <div class="stage stage-cert"><b>Practice &amp; Certifications:</b> TryHackMe, Hack The Box | CompTIA Security+, CEH, OSCP.</div>
 </div>
 
 <!-- CLOUD -->
 <div class="roadmap">
-<h3>Cloud Engineer Roadmap</h3>
+  <h3>2. Cloud Engineer Roadmap</h3>
+  <p class="roadmap-desc">Design, deploy, and manage scalable infrastructure in the cloud.</p>
 
-<div class="stage"><b>Beginner:</b> Networking, Linux basics, Virtual machines</div>
-
-<div class="stage"><b>Intermediate:</b> AWS EC2, Storage (S3), IAM users & roles</div>
-
-<div class="stage"><b>Advanced:</b> Load balancers, Auto scaling, High availability architecture</div>
-
+  <div class="stage"><b>Beginner:</b> Networking (VPC, Subnets, Routing), Linux administration, Virtualization &amp; basic Python/Bash scripting.</div>
+  <div class="stage"><b>Intermediate:</b> Core AWS / Azure / GCP services — Compute (EC2), Storage (S3), Databases (RDS), IAM users, roles, and policies.</div>
+  <div class="stage"><b>Advanced:</b> Load balancers, Auto Scaling, Serverless (AWS Lambda), High Availability &amp; Disaster Recovery, Cost optimization, Cloud security.</div>
+  <div class="stage stage-cert"><b>Practice &amp; Certifications:</b> Deploy a 3-tier web app on AWS/Azure | AWS Solutions Architect Associate, Azure AZ-104.</div>
 </div>
 
 <!-- DEVOPS -->
 <div class="roadmap">
-<h3>DevOps Roadmap</h3>
+  <h3>3. DevOps Engineer Roadmap</h3>
+  <p class="roadmap-desc">Automate software builds, testing, deployment, and infrastructure monitoring.</p>
 
-<div class="stage"><b>Beginner:</b> Linux, Git & GitHub, Terminal commands</div>
+  <div class="stage"><b>Beginner:</b> Linux commands, Shell scripting, Git &amp; GitHub workflows, Networking &amp; Web servers (Nginx / Apache).</div>
+  <div class="stage"><b>Intermediate:</b> Docker containers, Docker Compose, CI/CD pipelines (GitHub Actions, Jenkins, GitLab CI), Artifact registries.</div>
+  <div class="stage"><b>Advanced:</b> Kubernetes orchestration, Infrastructure as Code (Terraform, Ansible), Monitoring &amp; Logging (Prometheus, Grafana, ELK Stack).</div>
+  <div class="stage stage-cert"><b>Practice &amp; Certifications:</b> Build an automated CI/CD pipeline deploying a Dockerized app to Kubernetes | CKA, Terraform Associate.</div>
+</div>
 
-<div class="stage"><b>Intermediate:</b> Docker containers, CI/CD pipelines</div>
+<!-- AI & MACHINE LEARNING -->
+<div class="roadmap">
+  <h3>4. Artificial Intelligence &amp; ML Roadmap</h3>
+  <p class="roadmap-desc">Build intelligent models, deep learning systems, and generative AI applications.</p>
 
-<div class="stage"><b>Advanced:</b> Kubernetes, Monitoring (Prometheus), Infrastructure as Code</div>
+  <div class="stage"><b>Beginner:</b> Python programming, Math foundations (Linear algebra, Probability, Statistics), Data handling with NumPy &amp; Pandas.</div>
+  <div class="stage"><b>Intermediate:</b> Supervised &amp; Unsupervised Learning (Scikit-learn), Regression, Classification, Decision Trees, Model evaluation.</div>
+  <div class="stage"><b>Advanced:</b> Deep Learning (PyTorch / TensorFlow), Neural Networks, NLP, Transformers, Large Language Models (LLMs), RAG &amp; MLOps.</div>
+  <div class="stage stage-cert"><b>Practice &amp; Certifications:</b> Kaggle competitions, build a custom chatbot or image classifier | TensorFlow Developer, AWS ML Specialty.</div>
+</div>
 
+<!-- DATA & ANALYTICS -->
+<div class="roadmap">
+  <h3>5. Data &amp; Analytics Roadmap</h3>
+  <p class="roadmap-desc">Transform raw data into dashboards, business insights, and reliable data pipelines.</p>
+
+  <div class="stage"><b>Beginner:</b> Excel/Spreadsheets, SQL fundamentals (SELECT, JOIN, GROUP BY, Subqueries), Relational database concepts.</div>
+  <div class="stage"><b>Intermediate:</b> Python for data analysis (Pandas, Matplotlib), Data cleaning, BI visualization tools (Power BI, Tableau).</div>
+  <div class="stage"><b>Advanced:</b> Data Warehousing (Snowflake, BigQuery), ETL/ELT pipelines, Apache Spark, Airflow, Data modeling &amp; governance.</div>
+  <div class="stage stage-cert"><b>Practice &amp; Certifications:</b> Build an interactive sales/operations dashboard from a public dataset | Microsoft PL-300, Google Data Analytics.</div>
 </div>
 
 <!-- QUANTUM -->
 <div class="roadmap">
-<h3>Quantum Computing Roadmap</h3>
+  <h3>6. Quantum Computing Roadmap</h3>
+  <p class="roadmap-desc">Learn the foundations of quantum mechanics, circuits, and next-generation algorithms.</p>
 
-<div class="stage"><b>Beginner:</b> Linear algebra basics, Probability, Classical bits</div>
-
-<div class="stage"><b>Intermediate:</b> Qubits, Superposition, Quantum gates</div>
-
-<div class="stage"><b>Advanced:</b> Quantum algorithms, Shor’s algorithm, Quantum cryptography</div>
-
+  <div class="stage"><b>Beginner:</b> Linear algebra (vectors, matrices, complex numbers), Probability theory, Classical logic gates, Python basics.</div>
+  <div class="stage"><b>Intermediate:</b> Qubits, Superposition, Entanglement, Interference, Quantum gates (Hadamard, Pauli-X, CNOT), Building circuits in IBM Qiskit.</div>
+  <div class="stage"><b>Advanced:</b> Quantum algorithms (Shor’s, Grover’s, VQE), Quantum Error Correction, Post-Quantum Cryptography, Quantum Machine Learning (PennyLane).</div>
+  <div class="stage stage-cert"><b>Practice &amp; Platforms:</b> IBM Quantum Learning, Qiskit Textbook, IBM Quantum Composer &amp; Amazon Braket.</div>
 </div>
 
 </div>
 
 <footer>
-<h3>Quantum Valley</h3>
-<p>Technology Learning & Innovation Platform</p>
-<p>Email: ravitejajavvadi25@gmail.com</p>
-<p>Location: Hyderabad, India</p>
+  <h3>Quantum Valley</h3>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
+  <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
+  <p style="margin-top:20px; color:#94a3b8;">
+    © 2026 Quantum Valley. All Rights Reserved.
+  </p>
 </footer>
 
 <script>
 function toggleMenu(){
-document.querySelector(".nav-links").classList.toggle("active");
+    document.querySelector(".nav-links").classList.toggle("active");
+}
+</script>
+
+<script>
+const user = localStorage.getItem("quantum_user");
+
+if(user){
+    const loginLink = document.querySelector('a[href="login.html"]');
+
+    if(loginLink){
+        loginLink.textContent = "Dashboard";
+        loginLink.href = "dashboard.html";
+    }
 }
 </script>
 
