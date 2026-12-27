@@ -3,8 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Data & Analytics | Quantum Valley</title>
+<title>Data &amp; Analytics | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
+
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
@@ -13,60 +14,102 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
-<style>
 
+<style>
 /* INFO BOX */
-.info-box{
-    background:rgba(15,23,42,0.7);
-    border:1px solid rgba(56,189,248,0.25);
-    border-radius:16px;
-    padding:22px;
-    margin:20px auto;
-    max-width:850px;
-    text-align:left;
-    color:#cbd5e1;
-    line-height:1.7;
-    box-shadow:0 0 20px rgba(56,189,248,0.08);
+.info-box {
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 16px;
+    padding: 22px;
+    margin: 20px auto;
+    max-width: 850px;
+    text-align: left;
+    color: #cbd5e1;
+    line-height: 1.7;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.08);
+}
+
+/* TABLE */
+.table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 8px;
+    font-size: 0.94rem;
+}
+
+.comparison-table th,
+.comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+}
+
+.comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
 }
 
 /* ACCORDION */
-.accordion{
-    max-width:850px;
-    margin:20px auto;
+.accordion {
+    max-width: 850px;
+    margin: 20px auto;
 }
 
-.accordion-item{
-    border:1px solid rgba(56,189,248,0.25);
-    border-radius:12px;
-    margin-bottom:12px;
-    overflow:hidden;
-    background:#020617;
+.accordion-item {
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 12px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    background: #020617;
 }
 
-.accordion-title{
-    padding:16px;
-    cursor:pointer;
-    font-weight:bold;
-    color:#38bdf8;
-    background:#020617;
+.accordion-title {
+    padding: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #38bdf8;
+    background: #020617;
 }
 
-.accordion-title:hover{
-    background:#0f172a;
+.accordion-title:hover {
+    background: #0f172a;
 }
 
-.accordion-content{
-    max-height:0;
-    overflow:hidden;
-    transition:0.4s;
-    padding:0 16px;
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.4s;
+    padding: 0 16px;
+    color: #cbd5e1;
+    line-height: 1.6;
 }
 
-.accordion-item.active .accordion-content{
-    max-height:300px;
-    padding:16px;
+.accordion-item.active .accordion-content {
+    max-height: 400px;
+    padding: 16px;
 }
 
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
 </style>
 </head>
 
@@ -78,6 +121,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -86,7 +130,7 @@
         <a href="cloud.html">Cloud Computing</a>
         <a href="devops.html">DevOps</a>
         <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="data.html">Data & Analytics</a>
+        <a href="data.html">Data &amp; Analytics</a>
         <a href="ai.html">Artificial Intelligence</a>
 
         <a href="web-architecture.html">Web Architecture</a>
@@ -98,34 +142,64 @@
 </nav>
 
 <header class="hero">
-    <h1>Data & Analytics</h1>
-<p class="tagline">Understanding information to make better decisions</p>
+    <h1>Data &amp; Analytics</h1>
+    <p class="tagline">Turning raw information into actionable decisions</p>
 </header>
 
 <!-- WHAT IS DATA -->
 <section>
-<h2>What is Data?</h2>
+<h2>What is Data &amp; Data Analytics?</h2>
 <div class="info-box">
 <p>
-Data is raw information collected from users, systems, applications or devices.
-Examples include website visits, login records, transaction details and application logs.
+<b>Data</b> is raw information collected from users, systems, applications, or IoT devices—such as website visits, login records, sales transactions, and server logs.
+</p>
+<p style="margin-top:10px;">
+<b>Data Analytics</b> is the process of cleaning, transforming, and examining that raw data to uncover patterns, trends, and insights that guide smarter business and engineering decisions.
 </p>
 </div>
 </section>
 
-<!-- WHAT IS ANALYTICS -->
+<!-- 4 TYPES OF ANALYTICS -->
 <section>
-<h2>What is Data Analytics?</h2>
-<div class="info-box">
-<p>
-Data Analytics is the process of examining and analyzing data to discover patterns, trends and useful insights that help organizations make decisions.
-</p>
+<h2>The 4 Types of Data Analytics</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Type</th>
+      <th>Question Answered</th>
+      <th>Real-World Example</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Descriptive</b></td>
+      <td>What happened?</td>
+      <td>Monthly sales reports, website traffic dashboards</td>
+    </tr>
+    <tr>
+      <td><b>Diagnostic</b></td>
+      <td>Why did it happen?</td>
+      <td>Investigating why checkout drop-offs spiked last week</td>
+    </tr>
+    <tr>
+      <td><b>Predictive</b></td>
+      <td>What is likely to happen next?</td>
+      <td>Forecasting next quarter's demand or customer churn</td>
+    </tr>
+    <tr>
+      <td><b>Prescriptive</b></td>
+      <td>What action should we take?</td>
+      <td>Recommending dynamic pricing or optimal delivery routes</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
 <!-- DATA TYPES -->
 <section>
-<h2>Data Types</h2>
+<h2>Types of Data</h2>
 
 <div class="accordion">
 
@@ -133,8 +207,7 @@ Data Analytics is the process of examining and analyzing data to discover patter
 <div class="accordion-title">Structured Data</div>
 <div class="accordion-content">
 <p>
-Structured data is organized in rows and columns and stored inside databases.
-It follows a fixed schema and can be easily searched using SQL queries.
+Organized in rows and columns inside relational databases with a fixed schema. Easily queried using SQL.
 Examples: customer tables, login records, bank transactions, employee databases.
 </p>
 </div>
@@ -144,9 +217,8 @@ Examples: customer tables, login records, bank transactions, employee databases.
 <div class="accordion-title">Semi-Structured Data</div>
 <div class="accordion-content">
 <p>
-Semi-structured data does not follow strict tables but still has some organization using tags or keys.
-Commonly used in APIs and web applications.
-Examples: JSON files, XML responses, API responses and configuration files.
+Does not follow strict tables, but uses tags, keys, or hierarchy to organize fields. Widely used in APIs and web applications.
+Examples: JSON files, XML documents, API responses, and YAML configuration files.
 </p>
 </div>
 </div>
@@ -155,9 +227,8 @@ Examples: JSON files, XML responses, API responses and configuration files.
 <div class="accordion-title">Unstructured Data</div>
 <div class="accordion-content">
 <p>
-Unstructured data has no predefined format and cannot be stored in traditional database tables.
-It requires processing tools to analyze.
-Examples: images, videos, emails, chat messages and social media posts.
+Has no predefined format and cannot be stored directly in traditional relational tables. Requires specialized processing or AI models to analyze.
+Examples: images, videos, PDFs, emails, chat messages, and social media posts.
 </p>
 </div>
 </div>
@@ -165,48 +236,60 @@ Examples: images, videos, emails, chat messages and social media posts.
 </div>
 </section>
 
-<!-- DATA PIPELINE -->
+<!-- DATA PIPELINE & ETL -->
 <section>
-<h2>Data Pipeline</h2>
+<h2>Data Pipelines, ETL &amp; Storage</h2>
 <div class="info-box">
 <p>
-A data pipeline shows how system information travels inside an application:
+A <b>data pipeline</b> automates the movement of data from source systems to analytics dashboards:
 </p>
-<p>
-<b>Data → Logs → Processing → Dashboard → Alert</b>
+<p style="margin:10px 0;">
+<b>Sources → Ingestion (ETL / ELT) → Warehouse / Lake → Dashboards &amp; Alerts</b>
 </p>
 <ul>
-<li>Application generates events</li>
-<li>Events are written into logs</li>
-<li>Logs are processed by monitoring systems</li>
-<li>Dashboards display system health</li>
-<li>Alerts are triggered when errors occur</li>
+  <li><b>ETL (Extract, Transform, Load):</b> Data is extracted from sources, cleaned/transformed first, and then loaded into a database or warehouse.</li>
+  <li><b>ELT (Extract, Load, Transform):</b> Raw data is loaded directly into a cloud warehouse (like Snowflake or BigQuery) and transformed inside it using SQL.</li>
+  <li><b>Data Warehouse:</b> Optimized for structured, cleaned business data used in BI reporting (e.g., Snowflake, Amazon Redshift, Google BigQuery).</li>
+  <li><b>Data Lake:</b> Stores massive volumes of raw structured, semi-structured, and unstructured data (e.g., AWS S3, Azure Data Lake).</li>
 </ul>
 </div>
 </section>
 
 <!-- MONITORING & LOGS -->
 <section>
-<h2>Monitoring & Logs</h2>
+<h2>Operational Monitoring &amp; Logs</h2>
 <div class="info-box">
 <ul>
-<li><b>Application Logs:</b> Track user activity like login, logout, API requests.</li>
-<li><b>Error Logs:</b> Capture failures such as server errors, database errors, authentication failures.</li>
-<li><b>Monitoring Alerts:</b> Trigger notifications when system crashes, high CPU usage or service downtime occurs.</li>
+  <li><b>Application Logs:</b> Track user and system events such as logins, API calls, and background jobs.</li>
+  <li><b>Error Logs:</b> Capture failures like server crashes (500 errors), database timeouts, and authentication failures.</li>
+  <li><b>Metrics &amp; Alerts:</b> Track CPU, memory, latency, and error rates—triggering automated alerts when thresholds are crossed.</li>
+</ul>
+</div>
+</section>
+
+<!-- DATA ROLES -->
+<section>
+<h2>Key Data Career Roles</h2>
+<div class="info-box">
+<ul>
+  <li><b>Data Analyst:</b> Queries data (SQL/Excel), builds dashboards (Power BI/Tableau), and answers business questions.</li>
+  <li><b>Data Engineer:</b> Builds and maintains scalable data pipelines, ETL workflows, and cloud data warehouses.</li>
+  <li><b>Data Scientist:</b> Applies statistics and machine learning (Python) to build predictive models and run experiments.</li>
 </ul>
 </div>
 </section>
 
 <!-- TOOLS -->
 <section>
-<h2>Tools Used</h2>
+<h2>Tools Used in Industry</h2>
 <div class="info-box">
 <ul>
-<li><b>SQL:</b> Querying database records to verify users, transactions and login issues.</li>
-<li><b>Excel:</b> Filtering and analyzing exported reports and user data.</li>
-<li><b>Python:</b> Running small scripts for log analysis and automation.</li>
-<li><b>Power BI / Tableau:</b> Monitoring dashboards and visualizing system usage.</li>
-<li><b>Log Monitoring Tools:</b> Checking application logs, errors and alerts (ex: Datadog, Splunk).</li>
+  <li><b>SQL:</b> Querying, joining, and aggregating relational database records.</li>
+  <li><b>Excel / Google Sheets:</b> Quick filtering, pivot tables, and business reporting.</li>
+  <li><b>Python (Pandas, NumPy):</b> Data cleaning, automation, and statistical analysis.</li>
+  <li><b>Power BI &amp; Tableau:</b> Interactive executive dashboards and data visualization.</li>
+  <li><b>Apache Spark &amp; Airflow:</b> Big data processing and automated pipeline scheduling.</li>
+  <li><b>Datadog, Splunk &amp; Grafana:</b> Real-time log monitoring, metrics, and alerting.</li>
 </ul>
 </div>
 </section>
@@ -216,19 +299,30 @@ A data pipeline shows how system information travels inside an application:
 <h2>Why Data Analytics is Important</h2>
 <div class="info-box">
 <ul>
-<li>Helps companies understand customer behavior</li>
-<li>Improves product performance</li>
-<li>Detects fraud and security issues</li>
-<li>Supports business decision making</li>
+  <li>Reveals customer behavior, preferences, and retention trends.</li>
+  <li>Improves product reliability and operational efficiency.</li>
+  <li>Detects fraud, anomalies, and security threats early.</li>
+  <li>Replaces guesswork with evidence-based business decisions.</li>
 </ul>
 </div>
 </section>
 
+<section>
+<a href="index.html">
+<button>⬅ Back to Home</button>
+</a>
+</section>
+
 <footer>
   <h3>Quantum Valley</h3>
-  <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px; color:#94a3b8;">
     © 2026 Quantum Valley. All Rights Reserved.
   </p>
@@ -238,13 +332,10 @@ A data pipeline shows how system information travels inside an application:
 function toggleMenu(){
     document.querySelector(".nav-links").classList.toggle("active");
 }
-</script>
 
-<script>
-document.querySelectorAll(".accordion-title").forEach(item=>{
-    item.addEventListener("click",()=>{
-        const parent=item.parentElement;
-        parent.classList.toggle("active");
+document.querySelectorAll(".accordion-title").forEach(item => {
+    item.addEventListener("click", () => {
+        item.parentElement.classList.toggle("active");
     });
 });
 </script>
