@@ -5,7 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Quantum Computing | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
-    <!-- Google tag (gtag.js) -->
+
+<style>
+  .comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 0.95rem;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    padding: 12px 14px;
+    text-align: left;
+  }
+
+  .comparison-table th {
+    background-color: rgba(56, 189, 248, 0.15);
+    color: #38bdf8;
+    font-weight: 700;
+  }
+
+  .comparison-table tr:nth-child(even) {
+    background-color: rgba(148, 163, 184, 0.05);
+  }
+
+  .table-wrap {
+    overflow-x: auto;
+  }
+
+  .footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+  }
+</style>
+
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -23,6 +66,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -44,7 +88,7 @@
 
 <header class="hero">
     <h1>Quantum Computing</h1>
-<p class="tagline">The Future of Computing Technology</p>
+    <p class="tagline">The Future of Computing Technology</p>
 </header>
 
 <!-- WHAT IS QUANTUM -->
@@ -52,97 +96,160 @@
 <h2>What is Quantum Computing?</h2>
 <div class="info-box">
 <p>
-Traditional computers process information using bits. A bit can only be 0 or 1.
-Quantum computers use quantum bits called <b>qubits</b>.  
-A qubit can exist as 0 and 1 at the same time.
-This allows quantum computers to solve certain complex problems much faster than normal computers.
+Traditional computers process information using <b>bits</b>, where each bit can only be <b>0</b> or <b>1</b>.
+Quantum computers use quantum bits called <b>qubits</b>, which leverage the laws of quantum mechanics to exist in a combination of 0 and 1 at the same time.
+This allows quantum computers to solve specific mathematical, optimization, and simulation problems exponentially faster than classical supercomputers.
 </p>
 </div>
 </section>
 
-<!-- BIT VS QUBIT -->
+<!-- CLASSICAL VS QUANTUM -->
 <section>
-<h2>Bit vs Qubit</h2>
-<div class="info-box">
-<p>
-A classical computer works like a light switch — either OFF (0) or ON (1).  
-A quantum computer works like a spinning coin — it can be both heads and tails at the same time until observed.
-This special property is called <b>superposition</b>.
-</p>
+<h2>Classical vs. Quantum Computing</h2>
+<div class="info-box table-wrap">
+<table class="comparison-table">
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Classical Computer</th>
+      <th>Quantum Computer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Basic Unit</b></td>
+      <td>Bit (0 or 1)</td>
+      <td>Qubit (0, 1, or both via superposition)</td>
+    </tr>
+    <tr>
+      <td><b>Processing Style</b></td>
+      <td>Sequential / parallel deterministic logic</td>
+      <td>Probabilistic quantum state manipulation</td>
+    </tr>
+    <tr>
+      <td><b>Scaling Power</b></td>
+      <td>Linear with number of bits</td>
+      <td>Exponential ($2^n$ states for $n$ qubits)</td>
+    </tr>
+    <tr>
+      <td><b>Operating Environment</b></td>
+      <td>Room temperature</td>
+      <td>Often near absolute zero (-273°C)</td>
+    </tr>
+    <tr>
+      <td><b>Best Suited For</b></td>
+      <td>Everyday apps, web, databases, gaming</td>
+      <td>Cryptography, molecular simulation, optimization</td>
+    </tr>
+  </tbody>
+</table>
 </div>
 </section>
 
-<!-- SUPERPOSITION -->
+<!-- CORE PRINCIPLES -->
 <section>
-<h2>Superposition</h2>
+<h2>Core Principles of Quantum Mechanics</h2>
 <div class="info-box">
-<p>
-Superposition means a qubit can hold multiple states at once.
-Instead of trying every possibility one by one like a normal computer,
-a quantum computer can evaluate many possibilities simultaneously.
-This is one reason why quantum computers are extremely powerful.
-</p>
-</div>
-</section>
-
-<!-- ENTANGLEMENT -->
-<section>
-<h2>Quantum Entanglement</h2>
-<div class="info-box">
-<p>
-Quantum entanglement is a phenomenon where two qubits become connected.
-If you change one qubit, the other qubit changes instantly — even if they are far apart.
-Scientists use this property to create ultra-secure communication systems.
-</p>
+<ul>
+  <li><b>Superposition:</b> Like a spinning coin that is neither heads nor tails until it lands, a qubit holds a probability of both 0 and 1 simultaneously until measured.</li>
+  <li><b>Quantum Entanglement:</b> Two or more qubits become linked so that measuring the state of one instantly determines the state of the other, regardless of distance.</li>
+  <li><b>Quantum Interference:</b> Quantum algorithms use wave-like interference to amplify the probability of correct answers and cancel out wrong ones.</li>
+  <li><b>Measurement (Collapse):</b> Observing a qubit forces it out of superposition into a definite classical value of either 0 or 1.</li>
+</ul>
 </div>
 </section>
 
 <!-- QUANTUM GATES -->
 <section>
-<h2>Quantum Gates</h2>
+<h2>Quantum Gates &amp; Circuits</h2>
 <div class="info-box">
 <p>
-Quantum gates control qubits just like logic gates control bits in classical computers.
-They manipulate probability states of qubits to perform calculations.
-Examples include the Hadamard Gate and NOT Gate.
+Quantum gates control qubits just like logic gates (AND, OR, NOT) control bits in classical computers.
+They rotate and manipulate the probability states of qubits inside a <b>quantum circuit</b>:
 </p>
+<ul>
+  <li><b>Hadamard Gate (H):</b> Places a qubit into an equal superposition of 0 and 1.</li>
+  <li><b>Pauli-X Gate:</b> Acts like a classical NOT gate, flipping 0 to 1 and 1 to 0.</li>
+  <li><b>CNOT Gate (Controlled-NOT):</b> Operates on two qubits and is commonly used to create entanglement.</li>
+</ul>
+</div>
+</section>
+
+<!-- KEY ALGORITHMS -->
+<section>
+<h2>Famous Quantum Algorithms</h2>
+<div class="info-box">
+<ul>
+  <li><b>Shor’s Algorithm:</b> Factors large integers exponentially faster than classical methods, which has major implications for RSA encryption and post-quantum cryptography.</li>
+  <li><b>Grover’s Algorithm:</b> Provides a quadratic speedup for searching unstructured databases.</li>
+  <li><b>VQE (Variational Quantum Eigensolver):</b> A hybrid quantum-classical algorithm used in chemistry and materials science to find molecular ground-state energies.</li>
+</ul>
 </div>
 </section>
 
 <!-- WHY IMPORTANT -->
 <section>
-<h2>Why Quantum Computing is Important</h2>
+<h2>Real-World Applications</h2>
 <div class="info-box">
 <ul>
-<li>Breaking complex encryption algorithms</li>
-<li>Drug discovery and medical research</li>
-<li>Weather prediction and climate modeling</li>
-<li>Artificial intelligence optimization</li>
-<li>Financial risk analysis</li>
-<li>Space research simulations</li>
+  <li><b>Drug Discovery &amp; Chemistry:</b> Simulating complex molecules and protein folding accurately.</li>
+  <li><b>Cybersecurity:</b> Developing Post-Quantum Cryptography (PQC) and Quantum Key Distribution (QKD).</li>
+  <li><b>Optimization:</b> Improving global supply chains, traffic routing, and financial portfolio risk analysis.</li>
+  <li><b>Climate &amp; Energy:</b> Designing better batteries, solar materials, and weather models.</li>
+  <li><b>Artificial Intelligence:</b> Accelerating machine learning optimization and pattern recognition.</li>
+</ul>
+</div>
+</section>
+
+<!-- CHALLENGES -->
+<section>
+<h2>Current Challenges</h2>
+<div class="info-box">
+<ul>
+  <li><b>Decoherence:</b> Qubits are extremely fragile; tiny vibrations, heat, or electromagnetic noise can cause them to lose their quantum state in microseconds.</li>
+  <li><b>Quantum Error Correction:</b> Because qubits are noisy, hundreds or thousands of physical qubits are often needed to form a single reliable "logical qubit."</li>
+  <li><b>Hardware Scaling:</b> Maintaining ultra-cold cryogenic environments while scaling up to millions of qubits remains a major engineering hurdle.</li>
+</ul>
+</div>
+</section>
+
+<!-- TOOLS TO LEARN -->
+<section>
+<h2>Tools &amp; Frameworks to Start Learning</h2>
+<div class="info-box">
+<ul>
+  <li><b>IBM Qiskit:</b> The most popular open-source Python SDK for building and running quantum circuits on simulators and real IBM hardware.</li>
+  <li><b>Google Cirq:</b> Python framework designed for writing, manipulating, and optimizing quantum circuits.</li>
+  <li><b>PennyLane:</b> Open-source library focused on Quantum Machine Learning (QML) and hybrid quantum-classical computing.</li>
+  <li><b>IBM Quantum Composer:</b> A drag-and-drop visual tool in the browser for beginners to experiment with quantum gates without writing code.</li>
 </ul>
 </div>
 </section>
 
 <!-- REAL COMPANIES -->
 <section>
-<h2>Companies Working on Quantum Computing</h2>
+<h2>Leading Platforms &amp; Companies</h2>
 <div class="info-box">
 <ul>
-<li>IBM Quantum</li>
-<li>Google Quantum AI</li>
-<li>Microsoft Azure Quantum</li>
-<li>Intel Quantum Research</li>
-<li>Amazon Braket</li>
+  <li>IBM Quantum</li>
+  <li>Google Quantum AI</li>
+  <li>Microsoft Azure Quantum</li>
+  <li>Amazon Braket</li>
+  <li>IonQ &amp; Rigetti Computing</li>
 </ul>
 </div>
 </section>
 
 <footer>
   <h3>Quantum Valley</h3>
-  <p>Technology Learning & Innovation Platform</p>
-  <p>Email: ravitejajavvadi25@gmail.com</p>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
   <p>Location: Hyderabad, India</p>
+
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
+
   <p style="margin-top:20px; color:#94a3b8;">
     © 2026 Quantum Valley. All Rights Reserved.
   </p>
