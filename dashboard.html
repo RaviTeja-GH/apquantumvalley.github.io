@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Quantum Valley Dashboard</title>
+<title>Dashboard | Quantum Valley</title>
 <link rel="stylesheet" href="style.css?v=3">
 
-    <!-- Google tag (gtag.js) -->
+<!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-LDPKCEGY59"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -14,6 +14,124 @@
   gtag('js', new Date());
   gtag('config', 'G-LDPKCEGY59');
 </script>
+
+<style>
+.dashboard-wrap {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.dash-card {
+    background: rgba(15, 23, 42, 0.75);
+    border: 1px solid rgba(56, 189, 248, 0.25);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    text-align: left;
+    color: #cbd5e1;
+    line-height: 1.6;
+}
+
+.dash-card h2,
+.dash-card h3 {
+    color: #38bdf8;
+    margin-top: 0;
+}
+
+.profile-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.logout-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+}
+
+.quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.quick-links a {
+    display: inline-block;
+    padding: 8px 14px;
+    background: #020617;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-radius: 8px;
+    color: #7dd3fc;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.quick-links a:hover {
+    background: rgba(56, 189, 248, 0.15);
+}
+
+.message-card {
+    background: #020617;
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    padding: 16px 18px;
+    margin: 14px 0;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.12);
+}
+
+.message-card h3 {
+    color: #22d3ee;
+    margin: 0 0 8px;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+.sub-note {
+    font-size: 0.88rem;
+    color: #94a3b8;
+    margin-bottom: 14px;
+}
+
+.footer-disclaimer {
+    max-width: 720px;
+    margin: 16px auto 0;
+    padding: 12px 16px;
+    background-color: rgba(148, 163, 184, 0.1);
+    border: 1px solid rgba(148, 163, 184, 0.25);
+    border-radius: 6px;
+    font-size: 0.85rem;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+</style>
 </head>
 
 <body>
@@ -23,6 +141,7 @@
 
     <div class="nav-links">
         <a href="index.html">Home</a>
+        <a href="roadmap.html">Roadmaps</a>
 
         <a href="networking.html">Networking</a>
         <a href="linux.html">Linux / OS</a>
@@ -31,101 +150,122 @@
         <a href="cloud.html">Cloud Computing</a>
         <a href="devops.html">DevOps</a>
         <a href="cybersecurity.html">Cybersecurity</a>
-        <a href="data.html">Data & Analytics</a>
+        <a href="data.html">Data &amp; Analytics</a>
         <a href="ai.html">Artificial Intelligence</a>
 
         <a href="web-architecture.html">Web Architecture</a>
         <a href="quantum.html">Quantum Computing</a>
 
         <a href="contact.html">Contact</a>
-        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
     </div>
 </nav>
 
 <header class="hero">
-    <h1>Quantum Valley Members Area</h1>
-<p class="tagline">Authorized Access Granted</p>
+    <h1>Quantum Valley Dashboard</h1>
+    <p class="tagline">Authorized Access Granted</p>
 </header>
 
-<section>
+<div class="dashboard-wrap">
 
-<h2>Welcome</h2>
-<p>
-You have successfully accessed the protected Quantum System.
-Only logged-in users can see this page.
-</p>
+    <!-- USER PROFILE -->
+    <div class="dash-card">
+        <div class="profile-header">
+            <div id="profileBox"></div>
+            <button class="logout-btn" onclick="logout()">Logout</button>
+        </div>
+    </div>
 
-<!-- USER PROFILE -->
-<div id="profileBox"></div>
+    <!-- QUICK LEARNING LINKS -->
+    <div class="dash-card">
+        <h3>Quick Learning Shortcuts</h3>
+        <p class="sub-note">Jump straight into any technology track or career roadmap:</p>
+        <div class="quick-links">
+            <a href="roadmap.html">Learning Roadmaps</a>
+            <a href="quantum.html">Quantum Computing</a>
+            <a href="ai.html">Artificial Intelligence</a>
+            <a href="cloud.html">Cloud Computing</a>
+            <a href="devops.html">DevOps</a>
+            <a href="cybersecurity.html">Cybersecurity</a>
+            <a href="data.html">Data &amp; Analytics</a>
+            <a href="databases.html">Databases</a>
+            <a href="linux.html">Linux / OS</a>
+            <a href="networking.html">Networking</a>
+            <a href="web-architecture.html">Web Architecture</a>
+        </div>
+    </div>
 
-<!-- LOGOUT -->
-<button onclick="logout()">Logout</button>
+    <!-- VISITOR MESSAGES -->
+    <div class="dash-card">
+        <h2>Local Visitor Messages</h2>
+        <p class="sub-note">
+            Live submissions from the Contact page are delivered directly to your email via Formspree. Any locally saved browser messages appear below.
+        </p>
+        <div id="messagesContainer"></div>
+    </div>
 
-<hr style="margin:50px 0; border:1px solid rgba(255,255,255,0.1);">
+</div>
 
-<h2>Visitor Messages</h2>
-<p>Messages submitted from the Contact page</p>
+<footer>
+  <h3>Quantum Valley</h3>
+  <p>Technology Learning &amp; Innovation Platform</p>
+  <p>Domain Inquiries: <a href="mailto:ravitejajavvadi25@gmail.com" style="color:#38bdf8;">ravitejajavvadi25@gmail.com</a></p>
+  <p>Location: Hyderabad, India</p>
 
-<div id="messagesContainer"></div>
+  <div class="footer-disclaimer">
+    <strong>Notice &amp; Disclaimer:</strong> This domain is for sale. This website is an independent project and is not associated with, sponsored by, or officially connected to any government body, public institution, or third-party organization.
+  </div>
 
-</section>
+  <p style="margin-top:20px; color:#94a3b8;">
+    © 2026 Quantum Valley. All Rights Reserved.
+  </p>
+</footer>
 
 <script>
+function escapeHTML(str) {
+    return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+}
 
 // -------- PROTECT PAGE --------
-window.onload = function(){
-
+window.onload = function() {
     const user = localStorage.getItem("quantum_user");
 
-    // if not logged in → send to LOGIN (only when manually opening dashboard)
-    if(!user){
+    if (!user) {
         window.location.href = "login.html";
         return;
     }
 
     // -------- PROFILE --------
-    const loginTime = localStorage.getItem("login_time");
+    const loginTime = localStorage.getItem("login_time") || "Just now";
 
     document.getElementById("profileBox").innerHTML = `
         <h3>User Profile</h3>
-        <p><b>Username:</b> ${user}</p>
-        <p><b>Login Time:</b> ${loginTime}</p>
+        <p style="margin:4px 0;"><b>Username:</b> ${escapeHTML(user)}</p>
+        <p style="margin:4px 0;"><b>Login Time:</b> ${escapeHTML(loginTime)}</p>
     `;
 
     // -------- LOAD MESSAGES --------
-    let messages = JSON.parse(localStorage.getItem("quantum_messages")) || [];
-
+    const messages = JSON.parse(localStorage.getItem("quantum_messages")) || [];
     const container = document.getElementById("messagesContainer");
 
-    if(messages.length === 0){
-        container.innerHTML = "<p>No messages received yet.</p>";
-    }
-    else{
+    if (messages.length === 0) {
+        container.innerHTML = "<p>No local messages saved in this browser.</p>";
+    } else {
+        container.innerHTML = "";
         messages.slice().reverse().forEach((msg, index) => {
-
             const realIndex = messages.length - 1 - index;
 
             container.innerHTML += `
-                <div style="
-                    background:#020617;
-                    border:1px solid rgba(56,189,248,0.4);
-                    padding:15px;
-                    margin:15px auto;
-                    width:70%;
-                    border-radius:12px;
-                    text-align:left;
-                    box-shadow:0 0 12px rgba(56,189,248,0.2);
-                ">
-                    <h3 style="color:#22d3ee;">${msg.name}</h3>
-                    <p><b>Email:</b> ${msg.email}</p>
-                    <p><b>Message:</b> ${msg.message}</p>
-                    <small style="color:#94a3b8;">${msg.time}</small>
-                    <br><br>
-
-                    <button onclick="deleteMessage(${realIndex})"
-                    style="background:#ef4444; padding:8px 16px; border-radius:6px;">
-                    Delete
-                    </button>
+                <div class="message-card">
+                    <h3>${escapeHTML(msg.name)}</h3>
+                    <p><b>Email:</b> ${escapeHTML(msg.email)}</p>
+                    <p><b>Message:</b> ${escapeHTML(msg.message)}</p>
+                    <small style="color:#94a3b8;">${escapeHTML(msg.time)}</small><br>
+                    <button class="delete-btn" onclick="deleteMessage(${realIndex})">Delete</button>
                 </div>
             `;
         });
@@ -133,26 +273,21 @@ window.onload = function(){
 };
 
 // -------- DELETE MESSAGE --------
-function deleteMessage(i){
-    let messages = JSON.parse(localStorage.getItem("quantum_messages")) || [];
-    messages.splice(i,1);
+function deleteMessage(i) {
+    const messages = JSON.parse(localStorage.getItem("quantum_messages")) || [];
+    messages.splice(i, 1);
     localStorage.setItem("quantum_messages", JSON.stringify(messages));
     location.reload();
 }
 
-// -------- LOGOUT (FIXED) --------
-function logout(){
+// -------- LOGOUT --------
+function logout() {
     localStorage.removeItem("quantum_user");
     localStorage.removeItem("login_time");
-
-    // go to HOME (not login page)
     window.location.href = "index.html";
 }
 
-</script>
-
-<script>
-function toggleMenu(){
+function toggleMenu() {
     document.querySelector(".nav-links").classList.toggle("active");
 }
 </script>
